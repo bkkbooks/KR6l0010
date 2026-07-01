@@ -1,0 +1,3728 @@
+canonical_identifier: bkk:krp/KR6l0010/v1
+canonical_location: https://kanripo.org/bkk/KR6l0010/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 阿毘達磨大毘婆沙論
+  identifiers:
+    alt_id:
+    - T27n1545
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T27/T27n1545.xml
+    old_id: T27n1545
+  edition:
+    short: bkk
+editions:
+- short: 明
+  label: 明
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 宮
+  label: 宮
+  source_xml_id: wit3
+- short: 宋
+  label: 宋
+  source_xml_id: wit4
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 磧-CB
+  label: 磧-CB
+  source_xml_id: wit7
+- short: 麗-CB
+  label: 麗-CB
+  source_xml_id: wit5
+- short: 磧乙-CB
+  label: 磧乙-CB
+  source_xml_id: wit6
+- short: 北藏-CB
+  label: 北藏-CB
+  source_xml_id: wit8
+- short: 南藏
+  label: 南藏
+  source_xml_id: wit10
+- short: 中華-CB
+  label: 中華-CB
+  source_xml_id: wit11
+- short: 聖
+  label: 聖
+  source_xml_id: wit12
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6l0010_000.yaml, hash: 'sha256:39ded02f37483021aea9cb2b6fe8e3da98a906d1cb399046059ceb927479625b'}
+  - {seq: 1, filename: KR6l0010_001.yaml, hash: 'sha256:12071c35298b7cf83d1b31e4450770645523364d1500614bdba4a198bad9caac'}
+  - {seq: 2, filename: KR6l0010_002.yaml, hash: 'sha256:53b00673740a72f4bc321e38517119ffa44b28fcb5538e47e59a8d8049f8d7a8'}
+  - {seq: 3, filename: KR6l0010_003.yaml, hash: 'sha256:925921126114696b20c8b5c91a02a67ba413206fb15ffb16618a1da888f2af09'}
+  - {seq: 4, filename: KR6l0010_004.yaml, hash: 'sha256:6321bae5b3bd0fa5afcccf2adf602f5c860e4c7b8d651c98d75431041f3da6c1'}
+  - {seq: 5, filename: KR6l0010_005.yaml, hash: 'sha256:8a1a8b8521d8d48ded0e2bace44cc5357508f79b21e501588d2824a549a8ef6b'}
+  - {seq: 6, filename: KR6l0010_006.yaml, hash: 'sha256:685e13787685cba8b43965ce23395f36707c58e290349b505ce35e75ea8ef848'}
+  - {seq: 7, filename: KR6l0010_007.yaml, hash: 'sha256:0b26f0b0618da1f7bd1bbd1241993d1eb5865bfcacd8b273d2e30b3d76c0a31d'}
+  - {seq: 8, filename: KR6l0010_008.yaml, hash: 'sha256:38f62ae392b9b6bd4c278340a7007bcf9b369334583ea011a8cb12810a00b6d6'}
+  - {seq: 9, filename: KR6l0010_009.yaml, hash: 'sha256:14066cc90afc1902b262d95433142f325207bcc0f65b7e6f78e61e375a42ecfb'}
+  - {seq: 10, filename: KR6l0010_010.yaml, hash: 'sha256:82ff35987902fe3e9f91f1955f60484edff3355dfb907cb1740bd1ab4032032a'}
+  - {seq: 11, filename: KR6l0010_011.yaml, hash: 'sha256:f4b27e194c6eba5b3324703ea307b3a2e0bd49fb89f5f1fa988a4de9fe7bce51'}
+  - {seq: 12, filename: KR6l0010_012.yaml, hash: 'sha256:85f84dc9b0b7b47a5fd74b9462dc839797fb37b6722b2074b407d68ac2171915'}
+  - {seq: 13, filename: KR6l0010_013.yaml, hash: 'sha256:1b4a6dbb436f2324ccc907688f1c392e35e0fb865b04dc9634dc9d2cc93015f0'}
+  - {seq: 14, filename: KR6l0010_014.yaml, hash: 'sha256:7e4c56bac931a166d16b9dec0078fe61a6b7bd257937ac90d9ace733e8a6c7b0'}
+  - {seq: 15, filename: KR6l0010_015.yaml, hash: 'sha256:526e59a789eccbb46041ece88bc12c40ba353f4dd4f1981932f2021ce496effa'}
+  - {seq: 16, filename: KR6l0010_016.yaml, hash: 'sha256:44fb22af18e6fdd1d283211a2097d30b7a49aea0bf9abf50682f04511043db2c'}
+  - {seq: 17, filename: KR6l0010_017.yaml, hash: 'sha256:bf0f7fa3c305be337409375b33156c74f2157c2554c8a1c53bafebfda8a14d27'}
+  - {seq: 18, filename: KR6l0010_018.yaml, hash: 'sha256:a81b646080d0da1391ed48f57cc6bd670b1239566b3de0e2bf77cd7f93737b1d'}
+  - {seq: 19, filename: KR6l0010_019.yaml, hash: 'sha256:a72bed9a419dca2356f53f716d43d5796099f8db2fcf904d148611df288db6f2'}
+  - {seq: 20, filename: KR6l0010_020.yaml, hash: 'sha256:c33acad58d772c87f0222f551770df0c7ab28abe0d254dd9f066b01f672aef10'}
+  - {seq: 21, filename: KR6l0010_021.yaml, hash: 'sha256:99d91895f09ea3aedc097028057c163574fab8ee3f076ab89c16266f6d740b40'}
+  - {seq: 22, filename: KR6l0010_022.yaml, hash: 'sha256:8de148a0fbe2238952ab20d0616720309d61b2c963b26acfb146e0eea67703f0'}
+  - {seq: 23, filename: KR6l0010_023.yaml, hash: 'sha256:0fce15cced8f93021546654dc807b7e41e6c433b4435a126010c970122592b40'}
+  - {seq: 24, filename: KR6l0010_024.yaml, hash: 'sha256:eba01fe5af9e65edec5735679fa736e7b580a47a9546234ac5e2b991e9e25bd4'}
+  - {seq: 25, filename: KR6l0010_025.yaml, hash: 'sha256:87605627998624e5a0508887a81e07edec6960f7c1fd173480271ba783bb8281'}
+  - {seq: 26, filename: KR6l0010_026.yaml, hash: 'sha256:dbec48b271e64d8fd0a4501b200e57db252a5b38494f31e2e196e413670720fb'}
+  - {seq: 27, filename: KR6l0010_027.yaml, hash: 'sha256:653648c77833a3d8233f265b18a37a1fb68adc5099a17db0ff5e25c48845138e'}
+  - {seq: 28, filename: KR6l0010_028.yaml, hash: 'sha256:456d609e44f6c1384e63f77e293a7ae5e5e6adc72158e84f8d0614418f0db542'}
+  - {seq: 29, filename: KR6l0010_029.yaml, hash: 'sha256:ae2586eacc0f2427c7c57602af76b534805d42418bdadf27a59f87b2aebf09fa'}
+  - {seq: 30, filename: KR6l0010_030.yaml, hash: 'sha256:59e1ce08f8abfd3d5cfb23b0db1129464d0e2c33941a04a7db7d37f51c5eecee'}
+  - {seq: 31, filename: KR6l0010_031.yaml, hash: 'sha256:a44d715a9a650a0732606e0fcf652c4db629c216041a94f003cac3f04daed016'}
+  - {seq: 32, filename: KR6l0010_032.yaml, hash: 'sha256:55ffde3171165710d911ea5d91bcf224d26329eabeda305eac3a172f3281c388'}
+  - {seq: 33, filename: KR6l0010_033.yaml, hash: 'sha256:ac4c830427974fcfe41f489ddb153d341545fdddb431bd0024ffb5b781386858'}
+  - {seq: 34, filename: KR6l0010_034.yaml, hash: 'sha256:25bfb11e3c6bb732b8fe731741dc0f3b05974e819de12f37bc5a70e18acd7249'}
+  - {seq: 35, filename: KR6l0010_035.yaml, hash: 'sha256:6e17f4dafe676c0f9c172133b6931f5bf159de212e7f2c9ac04027bea45a00d4'}
+  - {seq: 36, filename: KR6l0010_036.yaml, hash: 'sha256:c3ed49e479e987592688d47daf7baf4b8cbc121f9537b7f790ca6dac057ca09d'}
+  - {seq: 37, filename: KR6l0010_037.yaml, hash: 'sha256:6e1f2533738dd3ce35d7b70a16ff4e7becca665df690685348951f1d70e6d8a8'}
+  - {seq: 38, filename: KR6l0010_038.yaml, hash: 'sha256:f56239425eaeb62d93c830d6626a4c62c50a31c351f9a75f3175cb10f9c3ecbf'}
+  - {seq: 39, filename: KR6l0010_039.yaml, hash: 'sha256:af068ab114578230df4666eaa28ffe91a5847d3075591796a67feead3bd4c591'}
+  - {seq: 40, filename: KR6l0010_040.yaml, hash: 'sha256:642ce5af907f03c52f6bcaae9fc09ceef0e029574551bb13bcdd9f7315304742'}
+  - {seq: 41, filename: KR6l0010_041.yaml, hash: 'sha256:dd9051fd8feb0134163c6d864729bd59f9d50b1e41bf95e5be550ffa1bee02f2'}
+  - {seq: 42, filename: KR6l0010_042.yaml, hash: 'sha256:7eaa1efa751afa68b6aa1d8e80fec81d7b48ce5507211695523fc32129f99482'}
+  - {seq: 43, filename: KR6l0010_043.yaml, hash: 'sha256:cc021d954751275b4526f6f39280c07aff94c85d219fd186818ae62dae562382'}
+  - {seq: 44, filename: KR6l0010_044.yaml, hash: 'sha256:a41a014fdb9d3bbb2ab30783e5516219a3d459cfcfa3ac69c3f409d5feb7bd41'}
+  - {seq: 45, filename: KR6l0010_045.yaml, hash: 'sha256:f63def05efa96b16477765c15a014f013c848cb2d7e538d09e2d626fc170a480'}
+  - {seq: 46, filename: KR6l0010_046.yaml, hash: 'sha256:8ccc56bf27b4d4e7099eacc9e4f4719c8ec4a9408225c1b940ec7e72c5355074'}
+  - {seq: 47, filename: KR6l0010_047.yaml, hash: 'sha256:d7311555ef438538e38eb021f78aa4c5f8170113db0719babecb707a249ef08e'}
+  - {seq: 48, filename: KR6l0010_048.yaml, hash: 'sha256:b9cf5ce100e4f7e59e0040b0a878b89dfb9be6476454aa67a9fe1e0dc3ec9ec8'}
+  - {seq: 49, filename: KR6l0010_049.yaml, hash: 'sha256:647fba64b40c45323591ab3d9efe9c91f64da907fef64ec3fd0cb25d7954ea71'}
+  - {seq: 50, filename: KR6l0010_050.yaml, hash: 'sha256:3fe0e6e81a2499adc947a305453bbafd8622b6980ba6a0b6a7cbbf52f8399e61'}
+  - {seq: 51, filename: KR6l0010_051.yaml, hash: 'sha256:71312a93e1150cd589f7db2081b4f93e01fa64e26ab8a72d9ac4aa3b258af676'}
+  - {seq: 52, filename: KR6l0010_052.yaml, hash: 'sha256:77669e93dec7c0372dbba3a9849af6db0e1d8d966ae0845d4ae20f1217adcabc'}
+  - {seq: 53, filename: KR6l0010_053.yaml, hash: 'sha256:04e7ac510bd14e0faff8d5650b8a3e9b0be1477bec2b973b982f8b36ae3d0c89'}
+  - {seq: 54, filename: KR6l0010_054.yaml, hash: 'sha256:52d4f930527c041c4066f72fa142daef6ff8d25203142753b8601678897b737c'}
+  - {seq: 55, filename: KR6l0010_055.yaml, hash: 'sha256:9daea7dad60e40a60fb0f76e7c470551f29297193f385165109b00fa50b526d6'}
+  - {seq: 56, filename: KR6l0010_056.yaml, hash: 'sha256:6ac502359806851bb8d80cc39cbd5853b3ed5af472bc9c02a5c81d179d76f466'}
+  - {seq: 57, filename: KR6l0010_057.yaml, hash: 'sha256:378384e30f48b51d539eafd95be55358a959b653c54c93fe7bc90244c8c519d2'}
+  - {seq: 58, filename: KR6l0010_058.yaml, hash: 'sha256:e01ddfc21992301259d8b2706949a9b554c89d9fae13a1688fce4e33ce63a014'}
+  - {seq: 59, filename: KR6l0010_059.yaml, hash: 'sha256:cac7ce0a52a74e0658572b311b7c278ea0d612604cf32d878b27ea525a6d72ae'}
+  - {seq: 60, filename: KR6l0010_060.yaml, hash: 'sha256:0149464a1cc02ba02809a6a473b03f501b2d2209fc4535325cc776fdeb2e2340'}
+  - {seq: 61, filename: KR6l0010_061.yaml, hash: 'sha256:6d7e6e52dbec5cc5e4fcceca0d0a0b86c70c1c545fbe7352e67d15a2ed9caf57'}
+  - {seq: 62, filename: KR6l0010_062.yaml, hash: 'sha256:4d3e21a3375975e56c14fe494ac2d4b3576338360cee1108d64357303e25ffae'}
+  - {seq: 63, filename: KR6l0010_063.yaml, hash: 'sha256:22a0fd215ddb7a73a0107140045177930c4227d942c7cc174ac1c9da6cdd2d3f'}
+  - {seq: 64, filename: KR6l0010_064.yaml, hash: 'sha256:c7dea3db408f11fb721df0b480ce0f3258eb6b98b3fc25c349edcb27c2ee5778'}
+  - {seq: 65, filename: KR6l0010_065.yaml, hash: 'sha256:bb468d665e37ab45e2a03d42e9a55ccd6324e11907e1d2d6f4c58cc12b928751'}
+  - {seq: 66, filename: KR6l0010_066.yaml, hash: 'sha256:a6a3619ab934aa8f8642d2e22fc50ff399beeab83860765504035e2a2f9a0f7c'}
+  - {seq: 67, filename: KR6l0010_067.yaml, hash: 'sha256:08ef13b8a9ce125ebee8afef33a500b32ecaaaccc6b9a1a99600a0a6c396f66b'}
+  - {seq: 68, filename: KR6l0010_068.yaml, hash: 'sha256:279ed8fab8ac04731475846aa2888d194e699a68c0279ee3cb0e9fa998a1eeb7'}
+  - {seq: 69, filename: KR6l0010_069.yaml, hash: 'sha256:bf67ba1ba4cbf7244ff87ebb4fb7050453ab1d63d554de19d8f54a3c3c97cd07'}
+  - {seq: 70, filename: KR6l0010_070.yaml, hash: 'sha256:3d9ca740505ed63adfd521e3de380f8d9e19bff0ebd4f6f2ea6d05180262b65c'}
+  - {seq: 71, filename: KR6l0010_071.yaml, hash: 'sha256:3d27864214b4367c5b439c6ad41f2e20f1239e2b800518f49a9b09840c82d14b'}
+  - {seq: 72, filename: KR6l0010_072.yaml, hash: 'sha256:590ad78b7012bbb780301410be6286fb071160a5eae818972dd765cc7abd5244'}
+  - {seq: 73, filename: KR6l0010_073.yaml, hash: 'sha256:76c87f15e2f6d8e755357a132c81ced1b8fd5f2499a4b692268f54435c64cb21'}
+  - {seq: 74, filename: KR6l0010_074.yaml, hash: 'sha256:2757d3f77046cdbf2f1bd238be11b14d7ec52d3118aab183917b9dfa6d20b0a6'}
+  - {seq: 75, filename: KR6l0010_075.yaml, hash: 'sha256:19c4e076637c679bb24c1090748ce7dc2418fb72f50c8c502a7aade349eb391d'}
+  - {seq: 76, filename: KR6l0010_076.yaml, hash: 'sha256:b18ef921ac5c94068e676bbb626288822b12328bb1355455e70e8742f2fe0c16'}
+  - {seq: 77, filename: KR6l0010_077.yaml, hash: 'sha256:f7ac8f65150117a6465550839c1e04fc8f12b27ffc01587b6e20b4b1ab170e15'}
+  - {seq: 78, filename: KR6l0010_078.yaml, hash: 'sha256:6530ad455b2554a55141e46fbd1ff0fe79ea8aeeff9571bf741d0b727620cc5e'}
+  - {seq: 79, filename: KR6l0010_079.yaml, hash: 'sha256:4127dceab6dc065fcafce965be2c1c137eb000dfb64713d3478abe7e28831f0a'}
+  - {seq: 80, filename: KR6l0010_080.yaml, hash: 'sha256:834a9a4179f5255e14762eff60acb6c7e4cf0dcca6dcd43c7f793725d1a81537'}
+  - {seq: 81, filename: KR6l0010_081.yaml, hash: 'sha256:db1bb1f3aac4d552ddb8d085c2d89879298afbb6647f4605efb061f6f0b47061'}
+  - {seq: 82, filename: KR6l0010_082.yaml, hash: 'sha256:06b22151f5e8a9ea7058ae2bfcc5fe9f543d1a409cdf65cb9736e1d0ffc72950'}
+  - {seq: 83, filename: KR6l0010_083.yaml, hash: 'sha256:d7251eaa6b2c6d6e42057c25cb86f7a93420419fae8e730fec974e7ade4cf436'}
+  - {seq: 84, filename: KR6l0010_084.yaml, hash: 'sha256:b7485aa5542e757cb3c3608e9e72cee9a36a1d6db3c19fa3fb81ec6e4455fea2'}
+  - {seq: 85, filename: KR6l0010_085.yaml, hash: 'sha256:2157b00c8ec709912836182d5c6f792ed6e722e2b31069c5fb4d909acd93a307'}
+  - {seq: 86, filename: KR6l0010_086.yaml, hash: 'sha256:8d7f56a994c164249b02fc9b43847c1645cfbe7db65f6be6af9949f6f7a1291b'}
+  - {seq: 87, filename: KR6l0010_087.yaml, hash: 'sha256:8f96dcf76e39f3b0068995644deec04cda43617aaafd462555e1496e46fcc15f'}
+  - {seq: 88, filename: KR6l0010_088.yaml, hash: 'sha256:a386c069de66801e24034c06d1fd6ab81129bb7b54dc3b12d6cf6029a7c1035b'}
+  - {seq: 89, filename: KR6l0010_089.yaml, hash: 'sha256:fc11770ffb94bf1025eadece36a1385cbad7654c227c4700bcd5aefed179b45d'}
+  - {seq: 90, filename: KR6l0010_090.yaml, hash: 'sha256:e9238c8fc7964cbd85a3a2d785bd75faa17cbc81a01bc6c5906353a6ea8441a1'}
+  - {seq: 91, filename: KR6l0010_091.yaml, hash: 'sha256:c9ebcfa2b76cde7aa68d2c45ca7fea8e5a5050b25bd1589e47fe8cba7b18ff8f'}
+  - {seq: 92, filename: KR6l0010_092.yaml, hash: 'sha256:ef6114fae0e986aadb7176971d323760a85b140fb0f00402b0437e2263b5a83a'}
+  - {seq: 93, filename: KR6l0010_093.yaml, hash: 'sha256:f96c64f799e12e8a94597667eb2c974a48573b0e9d6f23a38f0c71d9a6c5cdbf'}
+  - {seq: 94, filename: KR6l0010_094.yaml, hash: 'sha256:c2aa27c3b54ac619958afd5c4cd384cccfb04552adce0dc3942586e7f4d78046'}
+  - {seq: 95, filename: KR6l0010_095.yaml, hash: 'sha256:c076acafb81b4d9c55635f78f5b1168da042589ca70ff36354eb595e65c9d703'}
+  - {seq: 96, filename: KR6l0010_096.yaml, hash: 'sha256:f845861669f8034d616b71691d809ef1ab4188d988f189e76c2974cfaa1af17d'}
+  - {seq: 97, filename: KR6l0010_097.yaml, hash: 'sha256:7e6058678e3ef55074d00bf341b06f7c9c47fb7beda3a9086af5e10daa868495'}
+  - {seq: 98, filename: KR6l0010_098.yaml, hash: 'sha256:f745c71a5cc1ff3230d322c7c2cba766ddefbcab740863abe00af206e4cf440b'}
+  - {seq: 99, filename: KR6l0010_099.yaml, hash: 'sha256:dcaa6f87b757ff26da291364a7b62fcae5ddbdcc3998a4ad5932f270a21965c3'}
+  - {seq: 100, filename: KR6l0010_100.yaml, hash: 'sha256:86c41dae70714f56129885bc254edede57431610db7c2b36ef5c80c51e7b6e3f'}
+  - {seq: 101, filename: KR6l0010_101.yaml, hash: 'sha256:de633f0463a8c67ca5168f3ac296bdd506199cd94c51046b2e7b9efe18f21e88'}
+  - {seq: 102, filename: KR6l0010_102.yaml, hash: 'sha256:b4d1dc305b4fc55b21927178207a4bc16d8604e5cb028c006e2aabd68314e8db'}
+  - {seq: 103, filename: KR6l0010_103.yaml, hash: 'sha256:e189c48d4d85020af8743fbda48494029d9328eb0d8fd62bd8a2dc59ebc53959'}
+  - {seq: 104, filename: KR6l0010_104.yaml, hash: 'sha256:1d725624e2cb252811c6880ca33d31d2a943b6f9f86c6fe2edce9b2eed3d3c7d'}
+  - {seq: 105, filename: KR6l0010_105.yaml, hash: 'sha256:a62c81c80bf04b489b0ddc985c8ac2f69cbdc842dfa5cc0226feb3a1829b4753'}
+  - {seq: 106, filename: KR6l0010_106.yaml, hash: 'sha256:a5026fb5048862619adcc30140c458d228ac56c4a2713112044baaa4e197b924'}
+  - {seq: 107, filename: KR6l0010_107.yaml, hash: 'sha256:0f948781fbc9cbe3fcd67f39bfed8b816262dc9f23c7c0b171e746c82fcd039c'}
+  - {seq: 108, filename: KR6l0010_108.yaml, hash: 'sha256:d00db219f9d552b82765efb59401928c7ced145f058501ccc5b55d8b8d4fb97b'}
+  - {seq: 109, filename: KR6l0010_109.yaml, hash: 'sha256:b5ff873a3575594a86047ffc624b12c4efff1413516b87745ccf63fbaa4a3183'}
+  - {seq: 110, filename: KR6l0010_110.yaml, hash: 'sha256:3573f660fc9042a268730eb67c9455d1204c8d54d1d200b9aa8ffb8f433fc094'}
+  - {seq: 111, filename: KR6l0010_111.yaml, hash: 'sha256:cdc5488d97c0233bcab90c3dc276d6587d0f27c7e4c69a59118c8676a9e6527c'}
+  - {seq: 112, filename: KR6l0010_112.yaml, hash: 'sha256:7bc6ba143bcb240d180a4af9be5fcd2992e466bdf84754935f3d744ae703e4ec'}
+  - {seq: 113, filename: KR6l0010_113.yaml, hash: 'sha256:bb29df47f5318df45a75e4df59371518ebd6e1b491bb1f6899364a6957dd6457'}
+  - {seq: 114, filename: KR6l0010_114.yaml, hash: 'sha256:dfdb43a7240b6c67c117d03999378da97506818a7e30264812ee485f5dc61754'}
+  - {seq: 115, filename: KR6l0010_115.yaml, hash: 'sha256:00a009c07b6e60469d9a47e19299a458805a0a783dd3dacc2f106471836d1fa8'}
+  - {seq: 116, filename: KR6l0010_116.yaml, hash: 'sha256:c5c9fd0ba7104ffe48ec6e530bb476627b90c433ace6bfe5982f3668640a7bda'}
+  - {seq: 117, filename: KR6l0010_117.yaml, hash: 'sha256:de0935a32ef5ee1893dc9087028353d0957138f7279ce33ca8e3e03e3e398bf8'}
+  - {seq: 118, filename: KR6l0010_118.yaml, hash: 'sha256:008f5b0340d09b74658166f2e8ba7473a735fd27319bd961c18ae765ae7d17f1'}
+  - {seq: 119, filename: KR6l0010_119.yaml, hash: 'sha256:5a1f976c8c95674990cbcce255500b59009c52c585e6c0f125ea4f958dceeaab'}
+  - {seq: 120, filename: KR6l0010_120.yaml, hash: 'sha256:800c7d091cb3606723540566401d010b73c9231c3644665b2f807c3d5cc99bc9'}
+  - {seq: 121, filename: KR6l0010_121.yaml, hash: 'sha256:21d5355b152bcdb74afd664aa4fc208759f9027dc81be0f01ff0630ae8c70b71'}
+  - {seq: 122, filename: KR6l0010_122.yaml, hash: 'sha256:63064556e25c4563f1c4cdb11521e660d22bdce707c744906a6ec86299446465'}
+  - {seq: 123, filename: KR6l0010_123.yaml, hash: 'sha256:fba0c7fa8890a434e15a46899aab95a58766c99476bf48e79dd7583d2491a1e9'}
+  - {seq: 124, filename: KR6l0010_124.yaml, hash: 'sha256:5fe67be7697f840ea448d3b57b75f5f3d9bcd551601ff91cbb4d5afb58ff1182'}
+  - {seq: 125, filename: KR6l0010_125.yaml, hash: 'sha256:380e9f9e556baf2a2b15536cc55f24c52f15275cfd3634215fd174151d65ded5'}
+  - {seq: 126, filename: KR6l0010_126.yaml, hash: 'sha256:999ebca572914038b48d2a99ba671b68b0d3d5aaae66869a4e07b7122a2f17b3'}
+  - {seq: 127, filename: KR6l0010_127.yaml, hash: 'sha256:fc9144d84be9b3bbb11cfbc7dd7a2fddeca712629db2efbe967cc9da4dfac73e'}
+  - {seq: 128, filename: KR6l0010_128.yaml, hash: 'sha256:a538546ff0d5e5a77f0c0fb37cf8652326e36733249f0449105443c5b3f0f21f'}
+  - {seq: 129, filename: KR6l0010_129.yaml, hash: 'sha256:04e9e6680fa4b62e72468ea07be20cec53b4c2e8003b0a60c160f030f7085f20'}
+  - {seq: 130, filename: KR6l0010_130.yaml, hash: 'sha256:a9aad24460560f5e799755cd6fab88d52b4bd934b23c2d20cf6681e07815dec4'}
+  - {seq: 131, filename: KR6l0010_131.yaml, hash: 'sha256:539a72df8330a61725851c6d1dba8d1108db423563cdff076e9774595959ea49'}
+  - {seq: 132, filename: KR6l0010_132.yaml, hash: 'sha256:f75d3bcdf3df46ad352d00bdb854e8be420acbca5c7124d6f7d1b7482e8cc007'}
+  - {seq: 133, filename: KR6l0010_133.yaml, hash: 'sha256:273cbbdd57fe04295c53c4fc1c8cc3b146aacc64678efd263bcc94032e74d645'}
+  - {seq: 134, filename: KR6l0010_134.yaml, hash: 'sha256:004d36316e1d22ca9c781cd145f5a93d274bef486e34f2aa833f2f844ec51d70'}
+  - {seq: 135, filename: KR6l0010_135.yaml, hash: 'sha256:feeedf21d62a8b446f66f7d65278d5309f788de3e13cdb249ad60548df9933b5'}
+  - {seq: 136, filename: KR6l0010_136.yaml, hash: 'sha256:3f7a090496b3ab2cc1ab1b24e008ddc206ccdf21b8dcca2d45ba779fa9117c9a'}
+  - {seq: 137, filename: KR6l0010_137.yaml, hash: 'sha256:f700e77a74843a5f0938b42e2b3006b43c83f15a473ba6ab0ef0366281ec2464'}
+  - {seq: 138, filename: KR6l0010_138.yaml, hash: 'sha256:45100447111855d58725320258c9eb7fc580e5f073f8431bf4ae37cfaf73f041'}
+  - {seq: 139, filename: KR6l0010_139.yaml, hash: 'sha256:4f65c63e463391917c551649dcf232266d7ffb78c37cf2389b9561ed1debd63c'}
+  - {seq: 140, filename: KR6l0010_140.yaml, hash: 'sha256:230c37e3638c956641909d6d8135073280d2dd543ac7266ab76adad962f085db'}
+  - {seq: 141, filename: KR6l0010_141.yaml, hash: 'sha256:9b3eb23caee6fac546ae5b13907328e66ba875a11aed74e20e3033d197c7362a'}
+  - {seq: 142, filename: KR6l0010_142.yaml, hash: 'sha256:87f8b38f547a7681ab6ccb6f2815bb4676959e7b44d08dc24ab2b727e864e234'}
+  - {seq: 143, filename: KR6l0010_143.yaml, hash: 'sha256:ffded5ff64c41549dae204004c54bf4e45abd03b0970a9acfcde51496f7ccb52'}
+  - {seq: 144, filename: KR6l0010_144.yaml, hash: 'sha256:949e89ee17cdfb1b31a86a056e436561c70272c6f7aa8fcca33a9e60fa71dfe4'}
+  - {seq: 145, filename: KR6l0010_145.yaml, hash: 'sha256:9d04f05ea2b5aee5c7c192d8306068cf51ddabd3d58d649cce3b84b9c4d3a1f6'}
+  - {seq: 146, filename: KR6l0010_146.yaml, hash: 'sha256:2c114772cf813569fa394326cb2404f968fc6d24f7bf70c1c623ab70326df9ae'}
+  - {seq: 147, filename: KR6l0010_147.yaml, hash: 'sha256:fa37c7aab5c001a3099de6065bd2d7de44aa72a3f7de4a2fbf654c8ca066cf2c'}
+  - {seq: 148, filename: KR6l0010_148.yaml, hash: 'sha256:f7d096e14db6b2475fe946ac9035911ce2964818031726cd743fc98c37e08ae4'}
+  - {seq: 149, filename: KR6l0010_149.yaml, hash: 'sha256:16e0c27b1c07533498fb679452f24164cfbe488c715effe9cc18e754693b64c5'}
+  - {seq: 150, filename: KR6l0010_150.yaml, hash: 'sha256:ceb386061ab685a7639a4f2df0c95fa7d03896b99e0bd61887549e74729b896d'}
+  - {seq: 151, filename: KR6l0010_151.yaml, hash: 'sha256:1ada3ea72d7f26401fa97d14b871d371282282b09e26645399791504c9c17e9d'}
+  - {seq: 152, filename: KR6l0010_152.yaml, hash: 'sha256:684f5ea380b91237b2417716aa897e4c87783e087ec407c75b496edaec3b6087'}
+  - {seq: 153, filename: KR6l0010_153.yaml, hash: 'sha256:2e76248eeb50e49265cca5442bd7d240344076487aae903e3c7f7ad190ab6fc8'}
+  - {seq: 154, filename: KR6l0010_154.yaml, hash: 'sha256:59173fe4305bf8c8248f8f4b72bd1e6ddcea800395ddc72db782053d3d2f8eec'}
+  - {seq: 155, filename: KR6l0010_155.yaml, hash: 'sha256:8c9bd47922783d31ca9b64b669158173f9abb418ad079569ec7b847c1bc49dd0'}
+  - {seq: 156, filename: KR6l0010_156.yaml, hash: 'sha256:9498d785567fb567d68e4b0691da8ea21a2d794383aa9745befde8630ef19ead'}
+  - {seq: 157, filename: KR6l0010_157.yaml, hash: 'sha256:17be2808594a925750bb790f1a1521ba542f1b51732247b7d32e7e93706b60ca'}
+  - {seq: 158, filename: KR6l0010_158.yaml, hash: 'sha256:1f214042a39453b1d439ff7fc0f5c6a5f48de126e353b7fc494d01992e43f883'}
+  - {seq: 159, filename: KR6l0010_159.yaml, hash: 'sha256:3de8e110c1a8fa6fcab090caef117ea3285892f327a131fe103017a7076568a6'}
+  - {seq: 160, filename: KR6l0010_160.yaml, hash: 'sha256:e70dfbe765d58661dd2d74053ea1e96b05a5ec47e1f5177c7ac22fe37dbbcaa9'}
+  - {seq: 161, filename: KR6l0010_161.yaml, hash: 'sha256:2800b8c2d0b027c0b768729c90c3e61788f1346f8ccb54ed8b6383e2236dbc21'}
+  - {seq: 162, filename: KR6l0010_162.yaml, hash: 'sha256:c5722d061935e1037134212386ac717c5866de792a703ca379ded72a1cde9876'}
+  - {seq: 163, filename: KR6l0010_163.yaml, hash: 'sha256:6b0caca76a5986cd696d5869155c14ca2dc3ff37865f35d99a3c30009e420d73'}
+  - {seq: 164, filename: KR6l0010_164.yaml, hash: 'sha256:90191d15dab3fd54b507156765a349aa212d23228a094a3e90b867be672143f3'}
+  - {seq: 165, filename: KR6l0010_165.yaml, hash: 'sha256:26cf4060da0d091953a66b5cb2faca0e63121c628a7db0343b9c1bf9364bd663'}
+  - {seq: 166, filename: KR6l0010_166.yaml, hash: 'sha256:8195a0895615d8dae309c79ebd880c853605138340c8178ee761418d27a2bc96'}
+  - {seq: 167, filename: KR6l0010_167.yaml, hash: 'sha256:ff57e440766ff009e1238252a561b4318c8d64b6940be94db128a1a7cb6161c4'}
+  - {seq: 168, filename: KR6l0010_168.yaml, hash: 'sha256:1109319286a8229c3ee82d609569413935f3e647f9dbd5b9dea46b2658d1dd8f'}
+  - {seq: 169, filename: KR6l0010_169.yaml, hash: 'sha256:2e9b26d0b7d52061fec3d318426dc1031fa1f6524b6352e5d0668ab79ccdd4db'}
+  - {seq: 170, filename: KR6l0010_170.yaml, hash: 'sha256:1006c1e7489e39e194028952e6a96151d43f1600995b12bc8c0c15bcc20c2948'}
+  - {seq: 171, filename: KR6l0010_171.yaml, hash: 'sha256:cdb77d2895d01ff65547876b5524b9dc0996e6db8c5f5508fdb52a53fb19c69a'}
+  - {seq: 172, filename: KR6l0010_172.yaml, hash: 'sha256:baa7a5b18a7424fb844a54e4c58a737f3fe83af8f997d2e45abffe60c5b26221'}
+  - {seq: 173, filename: KR6l0010_173.yaml, hash: 'sha256:d52315bc8c6f8874ff75f210dce5b315c502997b016bc62e4eba76a4b91fcc43'}
+  - {seq: 174, filename: KR6l0010_174.yaml, hash: 'sha256:40ad466ed615b866192024fb8df16bb680f5105f2181e9f20122d7d72f278420'}
+  - {seq: 175, filename: KR6l0010_175.yaml, hash: 'sha256:9be4595015fa7fa7039e4aba888e3f90b603e637e994cada638114b99f7db57d'}
+  - {seq: 176, filename: KR6l0010_176.yaml, hash: 'sha256:5530b536a779de54b3ad0f355e8f1c620a965ebea3ef0dffd23d3f9a55bf5bc6'}
+  - {seq: 177, filename: KR6l0010_177.yaml, hash: 'sha256:ea155e46ab3d4a599264ef9c60e90e4028bdd6c1f5784daa3ab6f42211d4392c'}
+  - {seq: 178, filename: KR6l0010_178.yaml, hash: 'sha256:ffbb4c8b0a1f7d4affa5f3101a6979dab6d9ccdd2060f2d513b72472d01fa77a'}
+  - {seq: 179, filename: KR6l0010_179.yaml, hash: 'sha256:05d5c035618268ad3c3d10b139fd5eeebd80bda43841166aabc5c34634e2bcb7'}
+  - {seq: 180, filename: KR6l0010_180.yaml, hash: 'sha256:f6b95e5baae9f6e88e773270182e70d8fb8f4e3f8b51acaeb5064041be21e697'}
+  - {seq: 181, filename: KR6l0010_181.yaml, hash: 'sha256:ec55517a953376f666708279b1f206f3ee69686ac880b5e5cfe318213ec42550'}
+  - {seq: 182, filename: KR6l0010_182.yaml, hash: 'sha256:315d5c7fb0caacb3f00347caf147ec877156f06d2e7a7524a58555c3a7bb74d3'}
+  - {seq: 183, filename: KR6l0010_183.yaml, hash: 'sha256:3cda0c19f0a635d90f1a9d536f7a6a451711f49d184e221a92c410df7cf81732'}
+  - {seq: 184, filename: KR6l0010_184.yaml, hash: 'sha256:012de48a605b1fd7752ded93489828653b6117ba0e33b9179498bcbc5d363192'}
+  - {seq: 185, filename: KR6l0010_185.yaml, hash: 'sha256:975857b31056dfd920fcf83043a3a8ddb28e3162d41b98c4162b4986230c2179'}
+  - {seq: 186, filename: KR6l0010_186.yaml, hash: 'sha256:1deab945f959b7b4670d7e19ba8b2a18514365a1c5bb9602854b946058df96d0'}
+  - {seq: 187, filename: KR6l0010_187.yaml, hash: 'sha256:532a694684014f88ed228cc2761ec4b4112fc56886ea2db9206e2e846e27dfb4'}
+  - {seq: 188, filename: KR6l0010_188.yaml, hash: 'sha256:3da902b2fbc55fe5ccf4a5b0b40bdf15972957eb059dd0958808479d0e931184'}
+  - {seq: 189, filename: KR6l0010_189.yaml, hash: 'sha256:ae89e64063d8b067b9be4b1a5f27c18340fc56031e40b5c02613612a5e2ed2c2'}
+  - {seq: 190, filename: KR6l0010_190.yaml, hash: 'sha256:8706b6aa82194d184c2d2558fb17ee13adfaec62f3783d0781ddc78370c007b5'}
+  - {seq: 191, filename: KR6l0010_191.yaml, hash: 'sha256:649f731463a3059f6a13dc72b77d389f04c5844b57a35c183b28340b224b950e'}
+  - {seq: 192, filename: KR6l0010_192.yaml, hash: 'sha256:43c761e0d1f43da1922a2f380c23f4e013a9a50cd13643682529af607ac1a0b4'}
+  - {seq: 193, filename: KR6l0010_193.yaml, hash: 'sha256:cf8296d448f92140f756aeb135bd30fb9cdb82d6b3ef2b4f672c6ee813284317'}
+  - {seq: 194, filename: KR6l0010_194.yaml, hash: 'sha256:773f2585dc8cf98f161491aabf46598c8a0199b6d2164ca0e49b20b3bbeb121b'}
+  - {seq: 195, filename: KR6l0010_195.yaml, hash: 'sha256:e970c7764aae14c73a7f8b443c637cb39e1f88bc1582aacb3b77852ca0c33286'}
+  - {seq: 196, filename: KR6l0010_196.yaml, hash: 'sha256:e39653f93bd411802388f7610e719f6c6d1220090f5208e02f4380a019a886c4'}
+  - {seq: 197, filename: KR6l0010_197.yaml, hash: 'sha256:dd7b955197d4403338bdc4fae26748bca109e9f3bdb37cf1008505bcc5c88aed'}
+  - {seq: 198, filename: KR6l0010_198.yaml, hash: 'sha256:9d3188ec5fd864be6c3a0b548d1d0c4710c4f875f76ef6e3de6e0dd20acc9389'}
+  - {seq: 199, filename: KR6l0010_199.yaml, hash: 'sha256:696d37dfd4ecf46068e9f2de861cd16ecc6b91885b616b27547e081b141c0eb9'}
+  - {seq: 200, filename: KR6l0010_200.yaml, hash: 'sha256:4db92d7e51a27aadb7c1350a4b6dbb198a3c091e9438e215d2cd6e2f4834c4f1'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6l0010_001.markers.yaml, hash: 'sha256:4ca368a464414834c978714cc1b31a3a247eb244d9073ac8c9cfe9d584ad685a'}
+  - {seq: 2, role: markers, filename: assets/KR6l0010_002.markers.yaml, hash: 'sha256:28641492a927c0b9cdb208453d66b9aa260fd1f36b776d312dbe1b980bde2f36'}
+  - {seq: 3, role: markers, filename: assets/KR6l0010_003.markers.yaml, hash: 'sha256:44382cab96e8053381fa8192292fcec1b45e995798b53c3aec711065752d1377'}
+  - {seq: 4, role: markers, filename: assets/KR6l0010_004.markers.yaml, hash: 'sha256:6690ba94f614e3da3c98150dd261534fe4c8f1f1e4a85314c82535528b67bc21'}
+  - {seq: 5, role: markers, filename: assets/KR6l0010_005.markers.yaml, hash: 'sha256:b809ea7563ada8f63abea68ebd70f2b3a5b83448ae39bd348f1e52b269351f71'}
+  - {seq: 6, role: markers, filename: assets/KR6l0010_006.markers.yaml, hash: 'sha256:34bcc81a0be1e933b5bfeb958d3b4a4cd7ec98d86d844e6d62687a2ce016f03a'}
+  - {seq: 7, role: markers, filename: assets/KR6l0010_007.markers.yaml, hash: 'sha256:eef207b6dcd4f2e897787114f2c49986b587f8dadab8bb15c22478657ec7da7d'}
+  - {seq: 8, role: markers, filename: assets/KR6l0010_008.markers.yaml, hash: 'sha256:a22db54bf032132359bf245c347cb935a3f4241283e9af73aac14d711e18fc56'}
+  - {seq: 9, role: markers, filename: assets/KR6l0010_009.markers.yaml, hash: 'sha256:14aa13916e75c6c3151db461cb5bb95377895a115832a92f7c4b7652dd91a415'}
+  - {seq: 10, role: markers, filename: assets/KR6l0010_010.markers.yaml, hash: 'sha256:84a2c2d12fc69d5ffc286bb542d028d61ca58269520e327ec291171a7f12435a'}
+  - {seq: 11, role: markers, filename: assets/KR6l0010_011.markers.yaml, hash: 'sha256:108ed4ab2c9d7ac9d6dff396bd3094939444ce3f8846ea3aec35921887804dee'}
+  - {seq: 12, role: markers, filename: assets/KR6l0010_012.markers.yaml, hash: 'sha256:3f66729e178af33d3ba85e5e6f7466dc134213a88b249aef14201def8fa69221'}
+  - {seq: 13, role: markers, filename: assets/KR6l0010_013.markers.yaml, hash: 'sha256:1f5e9a450a5421aca32a909ef80883e44eed52015ffb82e710337c7452c6c31e'}
+  - {seq: 14, role: markers, filename: assets/KR6l0010_014.markers.yaml, hash: 'sha256:e122c875949ff404e87b88a599ed0b23742ea3d4316ea93c7b6a8e9cd94c89eb'}
+  - {seq: 15, role: markers, filename: assets/KR6l0010_015.markers.yaml, hash: 'sha256:294905d4f400114140bedbdb3fd23607668c4e849ef5794fc1165e35ef6d48a1'}
+  - {seq: 16, role: markers, filename: assets/KR6l0010_016.markers.yaml, hash: 'sha256:9013c0b78d549abc9da569649aafdffd9beda33973bceafa0a3d55db87917000'}
+  - {seq: 17, role: markers, filename: assets/KR6l0010_017.markers.yaml, hash: 'sha256:bd3327dea719135409ee3392183ad444cc78ff43b15645ef93a2204a3273a134'}
+  - {seq: 18, role: markers, filename: assets/KR6l0010_018.markers.yaml, hash: 'sha256:043e723d2cac4ed56448b39f4eba4a0bfc4ab44eabbe5ba756a63d954bfaa0bc'}
+  - {seq: 19, role: markers, filename: assets/KR6l0010_019.markers.yaml, hash: 'sha256:70d9bcb90600206b31b60e4b9bdf0e3fcad448514beac5dc5245146a039fd25a'}
+  - {seq: 20, role: markers, filename: assets/KR6l0010_020.markers.yaml, hash: 'sha256:e16f4491868c75374ed3a4063df62ea21d41d6aa31be4f82fa2b433dc0d40ee3'}
+  - {seq: 21, role: markers, filename: assets/KR6l0010_021.markers.yaml, hash: 'sha256:d2107e0281f91ba161081d9973a3cd8ccc78dbf177eb1035de5509db7d2fc16b'}
+  - {seq: 22, role: markers, filename: assets/KR6l0010_022.markers.yaml, hash: 'sha256:696173e670f55df8198a45747cfa476b23e084cb4e7ef7699617ac7e044bec9f'}
+  - {seq: 23, role: markers, filename: assets/KR6l0010_023.markers.yaml, hash: 'sha256:898bd62f8a5d84dce3e2ccb3373af3e0acdce8ac1ec364fff9be303b9155d672'}
+  - {seq: 24, role: markers, filename: assets/KR6l0010_024.markers.yaml, hash: 'sha256:c58aa92499145e250ecf7db47e4a87d272f5f1670b7be2b4f84946bc141e55aa'}
+  - {seq: 25, role: markers, filename: assets/KR6l0010_025.markers.yaml, hash: 'sha256:6d3717477d446a105b4dd63ed023bc910fb1643f192ed67c48bdeba7a20c9639'}
+  - {seq: 26, role: markers, filename: assets/KR6l0010_026.markers.yaml, hash: 'sha256:954b54727f5c4f02d13cc347b1db3ee99eed3f40235cf783540cbf6f21fb1ee2'}
+  - {seq: 27, role: markers, filename: assets/KR6l0010_027.markers.yaml, hash: 'sha256:fa617de2a347f8ae5a51565a7158546a7a1065bd191dc24db2fe35c599f48086'}
+  - {seq: 28, role: markers, filename: assets/KR6l0010_028.markers.yaml, hash: 'sha256:9f97a31306732401814947f3b2e090240657ad8ec2f6a4b08fffcb2b3005f20d'}
+  - {seq: 29, role: markers, filename: assets/KR6l0010_029.markers.yaml, hash: 'sha256:19712bec78a561a952f7ef6edd202c449c4c9fd83e2afc948b7117863af908c3'}
+  - {seq: 30, role: markers, filename: assets/KR6l0010_030.markers.yaml, hash: 'sha256:fabe7d5fe81e358a9ddc126f17536594f932f7d48949ca990f52b6af9559e50d'}
+  - {seq: 31, role: markers, filename: assets/KR6l0010_031.markers.yaml, hash: 'sha256:d9a51a42537fec36180f764d393c94760f35739420597fdf452e1a40cbb04cb2'}
+  - {seq: 32, role: markers, filename: assets/KR6l0010_032.markers.yaml, hash: 'sha256:da53ad8c797f82a24742b6bc647d362ad72ae6d5bf77a0e0e2821b61568fa6d7'}
+  - {seq: 33, role: markers, filename: assets/KR6l0010_033.markers.yaml, hash: 'sha256:aa5827a2e4d5faa67e57c794386c7c7285d4b060f2fd96449d285018a0f24835'}
+  - {seq: 34, role: markers, filename: assets/KR6l0010_034.markers.yaml, hash: 'sha256:9075b7a18a59d8390b36dab4381478649a716fb27d5c17dc1c29f40ecfc42713'}
+  - {seq: 35, role: markers, filename: assets/KR6l0010_035.markers.yaml, hash: 'sha256:58951cd780e90b24c265e6f66a5ee460e94fa45ab43d704c55e69c53b0eeac53'}
+  - {seq: 36, role: markers, filename: assets/KR6l0010_036.markers.yaml, hash: 'sha256:86fc746f8ea753c1b4e95d0fbc330080ea83a0c323a3f9e5c8eb8bf164735652'}
+  - {seq: 37, role: markers, filename: assets/KR6l0010_037.markers.yaml, hash: 'sha256:4b311f84f5d56918a7f63fe7ecc70b93cb6854884851287c2005f45393ab7105'}
+  - {seq: 38, role: markers, filename: assets/KR6l0010_038.markers.yaml, hash: 'sha256:3216a4145ffac3fad2d0e4462f062157ec2ac532cf91770765e63eb19f3555da'}
+  - {seq: 39, role: markers, filename: assets/KR6l0010_039.markers.yaml, hash: 'sha256:74a39c0fc1acd5cc7eb15e9f464685dc46ded8c65925e55aac5b34299cd1d05d'}
+  - {seq: 40, role: markers, filename: assets/KR6l0010_040.markers.yaml, hash: 'sha256:db6b3e62fe1977dd934616248b6d2753df4d90fe457ba294bdafdce47faef08d'}
+  - {seq: 41, role: markers, filename: assets/KR6l0010_041.markers.yaml, hash: 'sha256:c49fe25bef2713182dfdf7836449582a1daa3826d5351b53b4ecb810a6653460'}
+  - {seq: 42, role: markers, filename: assets/KR6l0010_042.markers.yaml, hash: 'sha256:659e309fb77be8697b502f524118c74c0023486b056bf9addac1ebba6e2d5242'}
+  - {seq: 43, role: markers, filename: assets/KR6l0010_043.markers.yaml, hash: 'sha256:5a2aee799f3c1646a6cf934fd117874300b4014e67fb816c785316cecc5173f7'}
+  - {seq: 44, role: markers, filename: assets/KR6l0010_044.markers.yaml, hash: 'sha256:08479373ef91fe922a90111404dda603b321b25eb413e2002613ffc351cab10a'}
+  - {seq: 45, role: markers, filename: assets/KR6l0010_045.markers.yaml, hash: 'sha256:bd1657e5d63a30f355e7053234a7a13fdbff0e5cf2a6ae50d60b41dc72034b19'}
+  - {seq: 46, role: markers, filename: assets/KR6l0010_046.markers.yaml, hash: 'sha256:485dffde52dbe14f30111f489b48e1879c4de293f874366d2d2a9c4f212a1a64'}
+  - {seq: 47, role: markers, filename: assets/KR6l0010_047.markers.yaml, hash: 'sha256:360f064e48ef2b135e1f64d1c2e8553b1a786675a84b5f5667211b9628cdc0a8'}
+  - {seq: 48, role: markers, filename: assets/KR6l0010_048.markers.yaml, hash: 'sha256:075d74c39d9d4488e84c71cf4baa02b40715d0c2e7c366eaf511fa24618d5043'}
+  - {seq: 49, role: markers, filename: assets/KR6l0010_049.markers.yaml, hash: 'sha256:005e43c7ada452454319c504fa248b820a10a9b48ce007052a02836dfb9cd40d'}
+  - {seq: 50, role: markers, filename: assets/KR6l0010_050.markers.yaml, hash: 'sha256:c9017b32ba411202e914e6efa41267bf37ff123b6107aff366608001101aedb7'}
+  - {seq: 51, role: markers, filename: assets/KR6l0010_051.markers.yaml, hash: 'sha256:8a50505314296b0938a293ab8de96380de7c37ff5ff7b1afd56d19ab851ea9b4'}
+  - {seq: 52, role: markers, filename: assets/KR6l0010_052.markers.yaml, hash: 'sha256:8a5fcdd25359dce731d41fba384731a13d42f489845e12de7c29b653d30f134c'}
+  - {seq: 53, role: markers, filename: assets/KR6l0010_053.markers.yaml, hash: 'sha256:a70e033d4bc27b95c22a39e009deb9dffa23ec5c92265c50e304f1f0b7beb522'}
+  - {seq: 54, role: markers, filename: assets/KR6l0010_054.markers.yaml, hash: 'sha256:1f0bbf4c87a01bd6f39efcb1044044dab15978a48a0f5684c49986d5e4eb8960'}
+  - {seq: 55, role: markers, filename: assets/KR6l0010_055.markers.yaml, hash: 'sha256:a05e49f0f7f62bb9def6e9a0ccd025ccc0d3f54a183ab19d2b9209769c92cce0'}
+  - {seq: 56, role: markers, filename: assets/KR6l0010_056.markers.yaml, hash: 'sha256:0cb1a9446e835b90da645ccba2f85c4c919aca3d420fe754169bb713fa459680'}
+  - {seq: 57, role: markers, filename: assets/KR6l0010_057.markers.yaml, hash: 'sha256:d89c9728bb92bb489f1b9dad812df1208417bc9b8e0d4089a6df711b105ece20'}
+  - {seq: 58, role: markers, filename: assets/KR6l0010_058.markers.yaml, hash: 'sha256:3135f23de5de16183d1e3483a1cce89408f3f8a22a146f4e9d126e29081162bb'}
+  - {seq: 59, role: markers, filename: assets/KR6l0010_059.markers.yaml, hash: 'sha256:a296c0e7d8c03f62f17bf9698ace46c27cc0f0e30e9bd04d0e0fc08fd487f0eb'}
+  - {seq: 60, role: markers, filename: assets/KR6l0010_060.markers.yaml, hash: 'sha256:81954a1ba639925f01726b8328cab157154b69ef1b738b0a998658522033a129'}
+  - {seq: 61, role: markers, filename: assets/KR6l0010_061.markers.yaml, hash: 'sha256:6017b7bee2d067cddfdd4daeca8a3a949c8795d37512563cd1affdbce4076a8f'}
+  - {seq: 62, role: markers, filename: assets/KR6l0010_062.markers.yaml, hash: 'sha256:49e54461385eab6bcd06ed48e09bfbe8b78525e770d4d52eef1469770ef07116'}
+  - {seq: 63, role: markers, filename: assets/KR6l0010_063.markers.yaml, hash: 'sha256:0612c89c24069d9013d87685d1becc98017e3c5af745729db8fb7f03688d7f64'}
+  - {seq: 64, role: markers, filename: assets/KR6l0010_064.markers.yaml, hash: 'sha256:f6f184b73375606a8d4e006625569e8fc325fa5b6b40172a7afd4108bd377518'}
+  - {seq: 65, role: markers, filename: assets/KR6l0010_065.markers.yaml, hash: 'sha256:f0ada8a2da12487c52e53cb7394367fff00860529eaa653f0f0d9426ed412000'}
+  - {seq: 66, role: markers, filename: assets/KR6l0010_066.markers.yaml, hash: 'sha256:6bfa2091390edd5ab93d285e9a476a7028fec6491f5d649e724acbb2825c9364'}
+  - {seq: 67, role: markers, filename: assets/KR6l0010_067.markers.yaml, hash: 'sha256:fcb22093f04c35b7ec5aaa1951b1f791de18f182eda9aaec50d6ab3a64659a34'}
+  - {seq: 68, role: markers, filename: assets/KR6l0010_068.markers.yaml, hash: 'sha256:fff23d1e18ac093cc395e1f26ded1f883f7b333be8fb1c1efdd29fab56864200'}
+  - {seq: 69, role: markers, filename: assets/KR6l0010_069.markers.yaml, hash: 'sha256:5af263c15cd62ec5e17837e8e38231bdf0403bcfc450626ef2757fc95348c9f9'}
+  - {seq: 70, role: markers, filename: assets/KR6l0010_070.markers.yaml, hash: 'sha256:e73ff95c7a6f4fb8e58a64fb9718fb63adeffa17c21e087d80c9810390a16520'}
+  - {seq: 71, role: markers, filename: assets/KR6l0010_071.markers.yaml, hash: 'sha256:0d9510ac6eda50c96d875170c4f8c9017e859ce45999cca7b2ab6a02ecd40195'}
+  - {seq: 72, role: markers, filename: assets/KR6l0010_072.markers.yaml, hash: 'sha256:37d2ddc3e1c1cf9765da0a159ae2d172daf025e9ea8a873618f769b63361f01e'}
+  - {seq: 73, role: markers, filename: assets/KR6l0010_073.markers.yaml, hash: 'sha256:b19c6907badd91c1e358dad3ad7f25c404c89d1c0f22fd8f76c283a8274b2d2e'}
+  - {seq: 74, role: markers, filename: assets/KR6l0010_074.markers.yaml, hash: 'sha256:8dfe1373a669aaf9c32783490c42c2338fba31dd4447114c43bb0da8ef660a09'}
+  - {seq: 75, role: markers, filename: assets/KR6l0010_075.markers.yaml, hash: 'sha256:b89bac324f2a82551cee8a0976d8ad7a39371a3ee632cfe9d833c5149e3a1929'}
+  - {seq: 76, role: markers, filename: assets/KR6l0010_076.markers.yaml, hash: 'sha256:1eff8e29223f633de944159003bc15771c264b5fd8817af6665490eba79bedaa'}
+  - {seq: 77, role: markers, filename: assets/KR6l0010_077.markers.yaml, hash: 'sha256:20bc4cb70a4fe34c52dee8574c2aa85db2959b9ceb009988cadf0ee2fd4f274d'}
+  - {seq: 78, role: markers, filename: assets/KR6l0010_078.markers.yaml, hash: 'sha256:3ca5746f30634078cc1ca904295fefd882fa7669bf97013f3ac83f794075fb66'}
+  - {seq: 79, role: markers, filename: assets/KR6l0010_079.markers.yaml, hash: 'sha256:d7caa260b8bc9afb91e40bbaf841545f6a323d6959e2202ebb00954d9cc94760'}
+  - {seq: 80, role: markers, filename: assets/KR6l0010_080.markers.yaml, hash: 'sha256:88b03a92a827d09987882485150b27921e9043055de15a9c33867b646d3a83e5'}
+  - {seq: 81, role: markers, filename: assets/KR6l0010_081.markers.yaml, hash: 'sha256:a42a648b4d0d05726f51c3e789f4aa035bbd9b58dabd15e931a16f18a28fa750'}
+  - {seq: 82, role: markers, filename: assets/KR6l0010_082.markers.yaml, hash: 'sha256:aa92fbf97ca4b6bbefec9c1c520db5d7052e05b2e009aebc8cf6cc9c9d8aa6c3'}
+  - {seq: 83, role: markers, filename: assets/KR6l0010_083.markers.yaml, hash: 'sha256:5ad1ecbcd0e19da6a36887c310592eee9878245bc6b983b7797ceb955b32ec73'}
+  - {seq: 84, role: markers, filename: assets/KR6l0010_084.markers.yaml, hash: 'sha256:7834f6fef43118a65b52c6d559c2cc08963bad31e3f1fda7c444573b7203ea04'}
+  - {seq: 85, role: markers, filename: assets/KR6l0010_085.markers.yaml, hash: 'sha256:1c1912c1db979aa185756400da6e5dc6aa2f7362e0b2d4a37d48997ed7e1552c'}
+  - {seq: 86, role: markers, filename: assets/KR6l0010_086.markers.yaml, hash: 'sha256:c50abb40c5dcaa9c65e1c793464dbb7db0da95679e7ed65f893e877be4db167b'}
+  - {seq: 89, role: markers, filename: assets/KR6l0010_089.markers.yaml, hash: 'sha256:b1324620cdd8835508214c6bf56b28d63943742cda8ad15c56205762bbaab0a8'}
+  - {seq: 90, role: markers, filename: assets/KR6l0010_090.markers.yaml, hash: 'sha256:8c16c39adcee850cb123b688b5d5e94247d619c8e70ef94880bf2cc8f24d39a7'}
+  - {seq: 93, role: markers, filename: assets/KR6l0010_093.markers.yaml, hash: 'sha256:3cd56010bdd29d89550488b4051f1f54b9ee9794fa83a0094c2bcaae37c42c16'}
+  - {seq: 94, role: markers, filename: assets/KR6l0010_094.markers.yaml, hash: 'sha256:aabe1fe63098a7ae4766ae3391514e9ad3bb7748a9546964b0d5ed959ebd25b4'}
+  - {seq: 95, role: markers, filename: assets/KR6l0010_095.markers.yaml, hash: 'sha256:04049241d084365d371096f3e17be2fbdcc43d098451311a717c764f95fadb3f'}
+  - {seq: 96, role: markers, filename: assets/KR6l0010_096.markers.yaml, hash: 'sha256:2f9b8b21ed2e3f0fde353b04a35a7264fabe201ace1fd74a6391ccbd30a69647'}
+  - {seq: 97, role: markers, filename: assets/KR6l0010_097.markers.yaml, hash: 'sha256:6c421847615a3be7581bd48425ce870d1f32b808b69169fde3527d2cc4db7724'}
+  - {seq: 98, role: markers, filename: assets/KR6l0010_098.markers.yaml, hash: 'sha256:3b71cec0b243a26723015f74dcfb82ebc28df3618a62e16d7e95f600ab758b9f'}
+  - {seq: 99, role: markers, filename: assets/KR6l0010_099.markers.yaml, hash: 'sha256:eec9a14a4f504f8cf98f7ca53abafafb0288f941a1d6f056e9c6847bc1b2da43'}
+  - {seq: 100, role: markers, filename: assets/KR6l0010_100.markers.yaml, hash: 'sha256:1e54b3a3994e943e557a8388501b344fab1a6394231f8fcd15cd2dc49e05f199'}
+  - {seq: 101, role: markers, filename: assets/KR6l0010_101.markers.yaml, hash: 'sha256:dd35ce0326fcd491240d4d312d277e5127317bb8eb0e664800b305c21357ba2a'}
+  - {seq: 102, role: markers, filename: assets/KR6l0010_102.markers.yaml, hash: 'sha256:e5950866231a5743fa62c9b14ee1216cb8958abd18e72b54ed694684c79d23a7'}
+  - {seq: 103, role: markers, filename: assets/KR6l0010_103.markers.yaml, hash: 'sha256:797834b27b6f08e19720e5f920fb53e61a796f1d1afae67da593a06d5eb5e4b2'}
+  - {seq: 104, role: markers, filename: assets/KR6l0010_104.markers.yaml, hash: 'sha256:7076c18c42dbde4f6931258fc09e40fb33f495681ad866b24f11500b7b327ba4'}
+  - {seq: 105, role: markers, filename: assets/KR6l0010_105.markers.yaml, hash: 'sha256:c0c3c83f8b9bd931a2d20b58317d95792255c5a4afea8800c0e7ee06709ce3f6'}
+  - {seq: 106, role: markers, filename: assets/KR6l0010_106.markers.yaml, hash: 'sha256:09b3e374f6c26230c9589d40a5848785dce769f7d739147cb9615fa06341ae5b'}
+  - {seq: 107, role: markers, filename: assets/KR6l0010_107.markers.yaml, hash: 'sha256:85e22e7b80fcbe92e42a3df7c6f1ecafc8f35851853ddc0724f216be18ca2750'}
+  - {seq: 108, role: markers, filename: assets/KR6l0010_108.markers.yaml, hash: 'sha256:8aa4a0413b47a192c24555dcf17d451cc0963ca5bbd12a65f30aecaabb6ca022'}
+  - {seq: 109, role: markers, filename: assets/KR6l0010_109.markers.yaml, hash: 'sha256:92248fabd245fdf10eba7c56039fe71f3d5743238373ffa88aabaebc6a6edf92'}
+  - {seq: 110, role: markers, filename: assets/KR6l0010_110.markers.yaml, hash: 'sha256:0ed24d0ef26e678a72fcff143306c6af693d9222734e06d9eb1323d954f076b0'}
+  - {seq: 111, role: markers, filename: assets/KR6l0010_111.markers.yaml, hash: 'sha256:864c24960227d2c17561f310a6058094e869e2aa4751039461fab93c59422770'}
+  - {seq: 112, role: markers, filename: assets/KR6l0010_112.markers.yaml, hash: 'sha256:802214fe301cf6067626bf7d89c7cfedd08f56761e5ccc73c0ad76314bf038ef'}
+  - {seq: 113, role: markers, filename: assets/KR6l0010_113.markers.yaml, hash: 'sha256:a438d36655c5fe487660364e8827bbdc9186ed5041adcaa37ccc51b0968eda56'}
+  - {seq: 114, role: markers, filename: assets/KR6l0010_114.markers.yaml, hash: 'sha256:6bd5e414952f0a22e1bbb9704796e05b571a75c15f95f8de6f94db4fb901608d'}
+  - {seq: 115, role: markers, filename: assets/KR6l0010_115.markers.yaml, hash: 'sha256:19f776f15429eeaf13f7b24f978cd4c440f744bde2bf5f74c74981547d42073e'}
+  - {seq: 116, role: markers, filename: assets/KR6l0010_116.markers.yaml, hash: 'sha256:480c36e9dd8e82e1eca0dc7eb04c7bed08180042b782e3af0c363a24f63008ce'}
+  - {seq: 117, role: markers, filename: assets/KR6l0010_117.markers.yaml, hash: 'sha256:6d35f33a166dc68b4365ce2b4259b77e98cf12498728a4effd75d1d2b8f810ed'}
+  - {seq: 118, role: markers, filename: assets/KR6l0010_118.markers.yaml, hash: 'sha256:3f2e16d297c6cebd876bbc6fe559bc037d2f86e1aba2eb4ccdfef4958eaa461b'}
+  - {seq: 119, role: markers, filename: assets/KR6l0010_119.markers.yaml, hash: 'sha256:5edf92869885382198a873f632f8be46402c6541155ba3a7322ae88909087783'}
+  - {seq: 120, role: markers, filename: assets/KR6l0010_120.markers.yaml, hash: 'sha256:9e1f1f940208f36abad03b1d8814c98f1dc7ad3f704a55717597bd96a530618d'}
+  - {seq: 121, role: markers, filename: assets/KR6l0010_121.markers.yaml, hash: 'sha256:20bcc3c9afe3b166809bb5b619147e75fd71620e5eb1be87160d79e3ebd1235d'}
+  - {seq: 122, role: markers, filename: assets/KR6l0010_122.markers.yaml, hash: 'sha256:9efa3fbe719f26e08552aab13fceffad2e9c7dc2c03d8594e63078df89638f9c'}
+  - {seq: 123, role: markers, filename: assets/KR6l0010_123.markers.yaml, hash: 'sha256:c4ec40055fbd68ec470966d4949a8ee0d7e539ec1603e2cadf3b46c8a8826c8f'}
+  - {seq: 124, role: markers, filename: assets/KR6l0010_124.markers.yaml, hash: 'sha256:5ebf3b05f6566c9b5e576b133aa0a5dfdc45682f3e0370ce061d2c86fc70493d'}
+  - {seq: 125, role: markers, filename: assets/KR6l0010_125.markers.yaml, hash: 'sha256:dc5a0b5c7f6b754897164365824cae94d754cb6fd9cf27a45cbbf63698611641'}
+  - {seq: 126, role: markers, filename: assets/KR6l0010_126.markers.yaml, hash: 'sha256:8cd86a4d81aae9ebb20c5bb79e47187551c11f0e6e7f004d23a005fdca719ce3'}
+  - {seq: 127, role: markers, filename: assets/KR6l0010_127.markers.yaml, hash: 'sha256:71b6d252c012857612578a9c4a190c48d958cf93ecb20cb6477fbcf65c476160'}
+  - {seq: 128, role: markers, filename: assets/KR6l0010_128.markers.yaml, hash: 'sha256:34aebddf5ea7b2f235737c6a1a1a1e78c1d52b8b321c05d239957ed2417594f4'}
+  - {seq: 129, role: markers, filename: assets/KR6l0010_129.markers.yaml, hash: 'sha256:f5f0293997dbf57447bb82dd28b88af75eb851357797d191b5e0510d0d3b9056'}
+  - {seq: 130, role: markers, filename: assets/KR6l0010_130.markers.yaml, hash: 'sha256:ade425bb7457ea8508bfffcdb74d027d46e4baf505548d1890c265f2652e3626'}
+  - {seq: 131, role: markers, filename: assets/KR6l0010_131.markers.yaml, hash: 'sha256:93cfa174721b504b6b959c9e74164878f898d3865091b4bbe1f4b532e478e40d'}
+  - {seq: 132, role: markers, filename: assets/KR6l0010_132.markers.yaml, hash: 'sha256:27c46eabbbac35caa366df2d7366ced7d24df369ae826e288ebdcc258c783cbb'}
+  - {seq: 133, role: markers, filename: assets/KR6l0010_133.markers.yaml, hash: 'sha256:d30f948d2fe8d7d0c5851e5098d0ddd04b99e66447a1d3d580c4d5f1c30b0b52'}
+  - {seq: 134, role: markers, filename: assets/KR6l0010_134.markers.yaml, hash: 'sha256:caadd030403085460db18fa5f82359edf42c198a71865e14da9b7a8d9ddffa4f'}
+  - {seq: 135, role: markers, filename: assets/KR6l0010_135.markers.yaml, hash: 'sha256:15979f60ce096bf4d55e20330ac9f2d86381676ce5f0a1b0811bb7ad458a9ec6'}
+  - {seq: 136, role: markers, filename: assets/KR6l0010_136.markers.yaml, hash: 'sha256:8de9cba639c9f2f0bc1d4cfb6af89cc5b62c0680c30fab508eb79ca32f1d3b68'}
+  - {seq: 137, role: markers, filename: assets/KR6l0010_137.markers.yaml, hash: 'sha256:1cf339bd9b2b50421531a3d5dc797548c6bb2478148bae643f9044dbd899afca'}
+  - {seq: 138, role: markers, filename: assets/KR6l0010_138.markers.yaml, hash: 'sha256:7adea41c00c834bfca262b91ff5d7045bc1e1a6f2dbd207c1b8429f2ec2049ae'}
+  - {seq: 139, role: markers, filename: assets/KR6l0010_139.markers.yaml, hash: 'sha256:14b4450140b9236492b1144a74ec1b0300728761c5cc42e9f4003fe26d495b6c'}
+  - {seq: 140, role: markers, filename: assets/KR6l0010_140.markers.yaml, hash: 'sha256:ecfb74ffd141ae679abc48bf97b61df4979c08a7430080dfc9a3c2780695826f'}
+  - {seq: 141, role: markers, filename: assets/KR6l0010_141.markers.yaml, hash: 'sha256:ffeb1ece617b42895d3eb663fc4884c21301c0aadb71f5903d3327f0c48d69e1'}
+  - {seq: 142, role: markers, filename: assets/KR6l0010_142.markers.yaml, hash: 'sha256:164cb284983e383c5ba6fa85f6060d3107fef2b48b8dc92e0445845a4a5f9e5f'}
+  - {seq: 143, role: markers, filename: assets/KR6l0010_143.markers.yaml, hash: 'sha256:626d7e7da710bfda42d24f8815b128fdf9ce18d4000b1c04919ebdacc761ae9e'}
+  - {seq: 144, role: markers, filename: assets/KR6l0010_144.markers.yaml, hash: 'sha256:182d203a70506939fc5461836112be02a6aa90b306e59ab392ce5c89c5714c20'}
+  - {seq: 145, role: markers, filename: assets/KR6l0010_145.markers.yaml, hash: 'sha256:6ff2e44b82b741efe21435f68ea3635d29d6b9dec9efa1b16f6e3ac659078e7d'}
+  - {seq: 146, role: markers, filename: assets/KR6l0010_146.markers.yaml, hash: 'sha256:02e22a6699eb656f20eaad0c0985a73dc288bc1a308e8a3c5f1729ce26273eb9'}
+  - {seq: 147, role: markers, filename: assets/KR6l0010_147.markers.yaml, hash: 'sha256:2df1ecd6099c5f8e23ac343028a4a7c2abcf2443c61055b9b8bbf082b5ed5e5d'}
+  - {seq: 148, role: markers, filename: assets/KR6l0010_148.markers.yaml, hash: 'sha256:4a6e27818b663110f3bf598398692137cbe9f4b24de2bcc38ff601c008d824bb'}
+  - {seq: 149, role: markers, filename: assets/KR6l0010_149.markers.yaml, hash: 'sha256:fa7aa32cc3c8868174dabadbdcb23c179abca6c65c5adbe4e724bd3328337947'}
+  - {seq: 150, role: markers, filename: assets/KR6l0010_150.markers.yaml, hash: 'sha256:5c1ecb1a87a28070f97fe39d85a27085846384bb822bdb18191c2b4a37147140'}
+  - {seq: 151, role: markers, filename: assets/KR6l0010_151.markers.yaml, hash: 'sha256:4a9892bec2724cb7e40fe2a4bbda73d75a521f59e95c6b08c734beca45a9d244'}
+  - {seq: 152, role: markers, filename: assets/KR6l0010_152.markers.yaml, hash: 'sha256:be38ee158767490a3a22399aeccc1b5f7c4d5feee01455d53e601cdc2bafc690'}
+  - {seq: 153, role: markers, filename: assets/KR6l0010_153.markers.yaml, hash: 'sha256:2d94dbbe8fa16549b1269fed1c8ea033661276c8041fb4981f54413707d1b977'}
+  - {seq: 154, role: markers, filename: assets/KR6l0010_154.markers.yaml, hash: 'sha256:fb75bcebd11cf56bfef4781ea307fdbd56c75ba3c0c839ca0bf7eeac77fa8131'}
+  - {seq: 155, role: markers, filename: assets/KR6l0010_155.markers.yaml, hash: 'sha256:090a1c24ef55b72a94c6b029d00163faf39695e4270ddec459a00093dfe3c770'}
+  - {seq: 156, role: markers, filename: assets/KR6l0010_156.markers.yaml, hash: 'sha256:38c688908be88e743d613e7c4bb86651092402bc3516312fbfb805f473b626e4'}
+  - {seq: 157, role: markers, filename: assets/KR6l0010_157.markers.yaml, hash: 'sha256:ecdaf4138314b91880cfd3bc02c3eaa673525f25f6e594ae3de781f1034846c0'}
+  - {seq: 158, role: markers, filename: assets/KR6l0010_158.markers.yaml, hash: 'sha256:abe045fefea6e01b14e54ad5ecf75668cdb739f414e0dcfd73007ec9c7ad0d41'}
+  - {seq: 160, role: markers, filename: assets/KR6l0010_160.markers.yaml, hash: 'sha256:8ad72b609850f8ad9ed1b37bd1bdcadf24fa026af0aa56dcb1061b23988791e3'}
+  - {seq: 161, role: markers, filename: assets/KR6l0010_161.markers.yaml, hash: 'sha256:f2da45af51d31fa1a349b08d624e1fba38962beeb08c743c0f11f747e7bda8e7'}
+  - {seq: 162, role: markers, filename: assets/KR6l0010_162.markers.yaml, hash: 'sha256:c075523d527b675891042e4c9bd156cd60fc5aefa4a026a2228c7d8bd2f2dd7a'}
+  - {seq: 163, role: markers, filename: assets/KR6l0010_163.markers.yaml, hash: 'sha256:97e0a4e4204646d83001db40e309ff186f64ce80a9c9d3ecef374227c2dfe31a'}
+  - {seq: 164, role: markers, filename: assets/KR6l0010_164.markers.yaml, hash: 'sha256:68eda5cfedbacc047a4becdab7428d2102556de25b137b15d6702214e0a4aa3d'}
+  - {seq: 165, role: markers, filename: assets/KR6l0010_165.markers.yaml, hash: 'sha256:e5e19d8649c7c9bc3ef3c88481fcc40a1e094660d2315724a0c8da6fab19ee05'}
+  - {seq: 166, role: markers, filename: assets/KR6l0010_166.markers.yaml, hash: 'sha256:be84818717ef91392ded0d3f0b36e012509fc6af6405c1272607b82ab07da81e'}
+  - {seq: 167, role: markers, filename: assets/KR6l0010_167.markers.yaml, hash: 'sha256:b2dcf4782ab30455d78ab2d34752159e093cfae16b15aa1d1546b8dec7832d8d'}
+  - {seq: 168, role: markers, filename: assets/KR6l0010_168.markers.yaml, hash: 'sha256:570c3ad23ef10303a66921f717d92c49e5fe71f349b5ed707e7d67c31ef5bd12'}
+  - {seq: 169, role: markers, filename: assets/KR6l0010_169.markers.yaml, hash: 'sha256:746f1305605546753f431c9be7a020c8d3485881a0a3e4f775df84c003cd463a'}
+  - {seq: 171, role: markers, filename: assets/KR6l0010_171.markers.yaml, hash: 'sha256:2e627d57af9bdabe45bcc33ba70531f0c36a01123180a50dcb7915f8452a0fbe'}
+  - {seq: 172, role: markers, filename: assets/KR6l0010_172.markers.yaml, hash: 'sha256:740a9458964e10eaab04b2ca0a54182e45ba78a84a85683f9c6438be59f0a9f7'}
+  - {seq: 173, role: markers, filename: assets/KR6l0010_173.markers.yaml, hash: 'sha256:149e59a2de21c3b5917e5b13c97f30f88d9d036a6c109352884497df4ce4cb38'}
+  - {seq: 174, role: markers, filename: assets/KR6l0010_174.markers.yaml, hash: 'sha256:bca3654e7339867d292dce43f7410bdfb021abc736e8e4149d4e25d930d9e749'}
+  - {seq: 175, role: markers, filename: assets/KR6l0010_175.markers.yaml, hash: 'sha256:845a65c61131ab4c5e9e313a64065429f5e22abd0df63c4f1aeed9d95d977e14'}
+  - {seq: 176, role: markers, filename: assets/KR6l0010_176.markers.yaml, hash: 'sha256:7f92917bf20c4d2256fd481b818ef7feeaba68c38335f1186478a087ad351f96'}
+  - {seq: 177, role: markers, filename: assets/KR6l0010_177.markers.yaml, hash: 'sha256:b5b9afa8e78fc34e0ae1735399c68bf7966d03b06250fc47979d3140a0ab8370'}
+  - {seq: 178, role: markers, filename: assets/KR6l0010_178.markers.yaml, hash: 'sha256:abafd1b17723c0b65cb6d8f9558199c92575d69ff8a9dc9a5486fd13d48df73a'}
+  - {seq: 179, role: markers, filename: assets/KR6l0010_179.markers.yaml, hash: 'sha256:bcdb54aa4602500ecdef2992d9f578dcf417aaa204b47cb108bb8d5810968392'}
+  - {seq: 180, role: markers, filename: assets/KR6l0010_180.markers.yaml, hash: 'sha256:92dd1aefdde90c33d02c0db4590f193e2443c675ad156cb66c0c618842464c4b'}
+  - {seq: 181, role: markers, filename: assets/KR6l0010_181.markers.yaml, hash: 'sha256:c8c2242e52a4fb086d507244c4faf04c54d5b893e8b83d204c7bd60c5b3c7993'}
+  - {seq: 182, role: markers, filename: assets/KR6l0010_182.markers.yaml, hash: 'sha256:f3a199c186e52b5f2bf73a55d067c1a30e58c497c43369b48e53fd7cf4643790'}
+  - {seq: 183, role: markers, filename: assets/KR6l0010_183.markers.yaml, hash: 'sha256:279663d677772f4073e42df93d2822249e7df67780fb8130e1fefe7530e458b7'}
+  - {seq: 185, role: markers, filename: assets/KR6l0010_185.markers.yaml, hash: 'sha256:2ea0d469782ca221446722575f8ff8503f90a62b715e0db77e6e91b498690519'}
+  - {seq: 186, role: markers, filename: assets/KR6l0010_186.markers.yaml, hash: 'sha256:6aaaf34b918e62c2efc996c65bea57015f3c58ca6e0c35564ba1b24993bf5735'}
+  - {seq: 187, role: markers, filename: assets/KR6l0010_187.markers.yaml, hash: 'sha256:557159c962b0b08b6f2e5be768a07991629a69b1fe659353539e78b89abab9bc'}
+  - {seq: 188, role: markers, filename: assets/KR6l0010_188.markers.yaml, hash: 'sha256:660397da60ec5e4bc0988815f03f3f6c7a3073ed38d5bfc5d05a76e59f852425'}
+  - {seq: 189, role: markers, filename: assets/KR6l0010_189.markers.yaml, hash: 'sha256:09216819f33bb8a43d37f74ab73f869a51f8d2e7bf75f25e947d30ac2ca3e5e2'}
+  - {seq: 190, role: markers, filename: assets/KR6l0010_190.markers.yaml, hash: 'sha256:8f67698a8194efad9782202b24416c7207006ace02b76ff88452332dfe03301d'}
+  - {seq: 191, role: markers, filename: assets/KR6l0010_191.markers.yaml, hash: 'sha256:8006dcf3c1cef2ef8ebcc1c1e833c6ef9521b70349ad21fe1538031fb31eba87'}
+  - {seq: 192, role: markers, filename: assets/KR6l0010_192.markers.yaml, hash: 'sha256:0ac8bfdd9b6ee4837806206b6d9e5f13bbd0dab70d90a0f891c2182fe4459fd3'}
+  - {seq: 193, role: markers, filename: assets/KR6l0010_193.markers.yaml, hash: 'sha256:0779fd71999a928f6022bd8ec85f04e511429ea37afc421bf423e605f41a950d'}
+  - {seq: 194, role: markers, filename: assets/KR6l0010_194.markers.yaml, hash: 'sha256:59f760727556bdf406c4850296f7f9457b4b48330830dcbc720b8bd1a3bcb510'}
+  - {seq: 195, role: markers, filename: assets/KR6l0010_195.markers.yaml, hash: 'sha256:aa63422e75af62a4bcb301818dda3fedd6a3a04945a0130b124990e237b0da1f'}
+  - {seq: 196, role: markers, filename: assets/KR6l0010_196.markers.yaml, hash: 'sha256:630780db80cdd7a9c29cb31747b961a4f9b6bc89f2fed1567da7a2a4a7b5fb80'}
+  - {seq: 197, role: markers, filename: assets/KR6l0010_197.markers.yaml, hash: 'sha256:f5bf4d06151df2b0d04ca2646e780b41f43d42a62ff354f4a0091c91530c09b5'}
+  - {seq: 198, role: markers, filename: assets/KR6l0010_198.markers.yaml, hash: 'sha256:a1e6e64867183038b6cd2c5c5464671a5b1638fab6198667564137132b84dfca'}
+  - {seq: 199, role: markers, filename: assets/KR6l0010_199.markers.yaml, hash: 'sha256:b0130b79c9a59f565af1092ad23569503f6a0ec755b53f1b98a7a276a7d5949b'}
+  - {seq: 200, role: markers, filename: assets/KR6l0010_200.markers.yaml, hash: 'sha256:c4c1dfabadf466b47b0ad260f114539127d22ead5ca17abf91c2866d7c8fcc45'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6l0010_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 5651
+  label: 阿毘達磨大毘婆沙論卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6l0010_T_001-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6l0010_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 7140
+  label: 阿毘達磨大毘婆沙論卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6l0010_T_002-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 1 雜蘊
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6l0010_T_002-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: 1 世第一法納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6l0010_T_002-mulu-3
+    span:
+    - body
+    - 17
+    - 17
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6l0010_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 6765
+  label: 阿毘達磨大毘婆沙論卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6l0010_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 6457
+  label: 阿毘達磨大毘婆沙論卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6l0010_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 6933
+  label: 阿毘達磨大毘婆沙論卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6l0010_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 6890
+  label: 阿毘達磨大毘婆沙論卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6l0010_T_007-juan-start
+    span:
+    - body
+    - 0
+    - 6977
+  label: 阿毘達磨大毘婆沙論卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6l0010_T_008-juan-start
+    span:
+    - body
+    - 0
+    - 6557
+  label: 阿毘達磨大毘婆沙論卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6l0010_T_009-juan-start
+    span:
+    - body
+    - 0
+    - 6705
+  label: 阿毘達磨大毘婆沙論卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6l0010_T_009-mulu-1
+    span:
+    - body
+    - 2459
+    - 2459
+  label: 2 智納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6l0010_T_009-mulu-2
+    span:
+    - body
+    - 2459
+    - 2459
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6l0010_T_010-juan-start
+    span:
+    - body
+    - 0
+    - 6947
+  label: 阿毘達磨大毘婆沙論卷第十
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6l0010_T_011-juan-start
+    span:
+    - body
+    - 0
+    - 6710
+  label: 阿毘達磨大毘婆沙論卷第十一
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6l0010_T_012-juan-start
+    span:
+    - body
+    - 0
+    - 7781
+  label: 阿毘達磨大毘婆沙論卷第十二
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6l0010_T_013-juan-start
+    span:
+    - body
+    - 0
+    - 6835
+  label: 阿毘達磨大毘婆沙論卷第十三
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6l0010_T_014-juan-start
+    span:
+    - body
+    - 0
+    - 6865
+  label: 阿毘達磨大毘婆沙論卷第十四
+  type: juan
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6l0010_T_015-juan-start
+    span:
+    - body
+    - 0
+    - 7097
+  label: 阿毘達磨大毘婆沙論卷第十五
+  type: juan
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6l0010_T_016-juan-start
+    span:
+    - body
+    - 0
+    - 7437
+  label: 阿毘達磨大毘婆沙論卷第十六
+  type: juan
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6l0010_T_017-juan-start
+    span:
+    - body
+    - 0
+    - 7462
+  label: 阿毘達磨大毘婆沙論卷第十七
+  type: juan
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6l0010_T_018-juan-start
+    span:
+    - body
+    - 0
+    - 7574
+  label: 阿毘達磨大毘婆沙論卷第十八
+  type: juan
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6l0010_T_019-juan-start
+    span:
+    - body
+    - 0
+    - 7456
+  label: 阿毘達磨大毘婆沙論卷第十九
+  type: juan
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6l0010_T_020-juan-start
+    span:
+    - body
+    - 0
+    - 7416
+  label: 阿毘達磨大毘婆沙論卷第二十
+  type: juan
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6l0010_T_021-juan-start
+    span:
+    - body
+    - 0
+    - 7239
+  label: '阿毘達磨大毘婆沙論卷第二十
+
+    一'
+  type: juan
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6l0010_T_022-juan-start
+    span:
+    - body
+    - 0
+    - 7336
+  label: '阿毘達磨大毘婆沙論卷第二十
+
+    二'
+  type: juan
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6l0010_T_023-juan-start
+    span:
+    - body
+    - 0
+    - 7270
+  label: '阿毘達磨大毘婆沙論卷第二十
+
+    三'
+  type: juan
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6l0010_T_023-mulu-1
+    span:
+    - body
+    - 1542
+    - 1542
+  label: 3 補特伽羅納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6l0010_T_023-mulu-2
+    span:
+    - body
+    - 1542
+    - 1542
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6l0010_T_024-juan-start
+    span:
+    - body
+    - 0
+    - 7451
+  label: '阿毘達磨大毘婆沙論卷第二十
+
+    四'
+  type: juan
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6l0010_T_025-juan-start
+    span:
+    - body
+    - 0
+    - 7186
+  label: '阿毘達磨大毘婆沙論卷第二十
+
+    五'
+  type: juan
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6l0010_T_026-juan-start
+    span:
+    - body
+    - 0
+    - 7153
+  label: '阿毘達磨大毘婆沙論卷第二十
+
+    六'
+  type: juan
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6l0010_T_027-juan-start
+    span:
+    - body
+    - 0
+    - 7292
+  label: '阿毘達磨大毘婆沙論卷第二十
+
+    七'
+  type: juan
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6l0010_T_028-juan-start
+    span:
+    - body
+    - 0
+    - 7261
+  label: '阿毘達磨大毘婆沙論卷第二十
+
+    八'
+  type: juan
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6l0010_T_029-juan-start
+    span:
+    - body
+    - 0
+    - 7227
+  label: '阿毘達磨大毘婆沙論卷第二十
+
+    九'
+  type: juan
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6l0010_T_029-mulu-1
+    span:
+    - body
+    - 4209
+    - 4209
+  label: 4 愛敬納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6l0010_T_029-mulu-2
+    span:
+    - body
+    - 4209
+    - 4209
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6l0010_T_030-juan-start
+    span:
+    - body
+    - 0
+    - 7187
+  label: 阿毘達磨大毘婆沙論卷第三十
+  type: juan
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6l0010_T_031-juan-start
+    span:
+    - body
+    - 0
+    - 7043
+  label: '阿毘達磨大毘婆沙論卷第三十
+
+    一'
+  type: juan
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6l0010_T_032-juan-start
+    span:
+    - body
+    - 0
+    - 7910
+  label: '阿毘達磨大毘婆沙論卷第三十
+
+    二'
+  type: juan
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6l0010_T_033-juan-start
+    span:
+    - body
+    - 0
+    - 8346
+  label: '阿毘達磨大毘婆沙論卷第三十
+
+    三'
+  type: juan
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6l0010_T_034-juan-start
+    span:
+    - body
+    - 0
+    - 7051
+  label: '阿毘達磨大毘婆沙論卷第三十
+
+    四'
+  type: juan
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6l0010_T_034-mulu-1
+    span:
+    - body
+    - 5285
+    - 5285
+  label: 5 無慚愧納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6l0010_T_034-mulu-2
+    span:
+    - body
+    - 5285
+    - 5285
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6l0010_T_035-juan-start
+    span:
+    - body
+    - 0
+    - 6818
+  label: '阿毘達磨大毘婆沙論卷第三十
+
+    五'
+  type: juan
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6l0010_T_036-juan-start
+    span:
+    - body
+    - 0
+    - 6765
+  label: '阿毘達磨大毘婆沙論卷第三十
+
+    六'
+  type: juan
+  level: 1
+- ref:
+    seq: 37
+    marker_id: KR6l0010_T_037-juan-start
+    span:
+    - body
+    - 0
+    - 6669
+  label: '阿毘達磨大毘婆沙論卷第三十
+
+    七'
+  type: juan
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6l0010_T_038-juan-start
+    span:
+    - body
+    - 0
+    - 6950
+  label: '阿毘達磨大毘婆沙論卷第三十
+
+    八'
+  type: juan
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6l0010_T_038-mulu-1
+    span:
+    - body
+    - 4446
+    - 4446
+  label: 6 相納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6l0010_T_038-mulu-2
+    span:
+    - body
+    - 4446
+    - 4446
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6l0010_T_039-juan-start
+    span:
+    - body
+    - 0
+    - 7005
+  label: '阿毘達磨大毘婆沙論卷第三十
+
+    九'
+  type: juan
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6l0010_T_039-mulu-1
+    span:
+    - body
+    - 5057
+    - 5057
+  label: 7 無義納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6l0010_T_039-mulu-2
+    span:
+    - body
+    - 5057
+    - 5057
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6l0010_T_040-juan-start
+    span:
+    - body
+    - 0
+    - 7059
+  label: 阿毘達磨大毘婆沙論卷第四十
+  type: juan
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6l0010_T_041-juan-start
+    span:
+    - body
+    - 0
+    - 7558
+  label: '阿毘達磨大毘婆沙論卷第四十
+
+    一'
+  type: juan
+  level: 1
+- ref:
+    seq: 42
+    marker_id: KR6l0010_T_042-juan-start
+    span:
+    - body
+    - 0
+    - 7409
+  label: '阿毘達磨大毘婆沙論卷第四十
+
+    二'
+  type: juan
+  level: 1
+- ref:
+    seq: 42
+    marker_id: KR6l0010_T_042-mulu-1
+    span:
+    - body
+    - 1236
+    - 1236
+  label: 8 思納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 42
+    marker_id: KR6l0010_T_042-mulu-2
+    span:
+    - body
+    - 1236
+    - 1236
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6l0010_T_043-juan-start
+    span:
+    - body
+    - 0
+    - 7353
+  label: '阿毘達磨大毘婆沙論卷第四十
+
+    三'
+  type: juan
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6l0010_T_044-juan-start
+    span:
+    - body
+    - 0
+    - 7093
+  label: '阿毘達磨大毘婆沙論卷第四十
+
+    四'
+  type: juan
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6l0010_T_045-juan-start
+    span:
+    - body
+    - 0
+    - 6975
+  label: '阿毘達磨大毘婆沙論卷第四十
+
+    五'
+  type: juan
+  level: 1
+- ref:
+    seq: 46
+    marker_id: KR6l0010_T_046-juan-start
+    span:
+    - body
+    - 0
+    - 6995
+  label: '阿毘達磨大毘婆沙論卷第四十
+
+    六'
+  type: juan
+  level: 1
+- ref:
+    seq: 46
+    marker_id: KR6l0010_T_046-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 2 結蘊
+  type: mulu
+  level: 1
+- ref:
+    seq: 46
+    marker_id: KR6l0010_T_046-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: 1 不善納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 46
+    marker_id: KR6l0010_T_046-mulu-3
+    span:
+    - body
+    - 17
+    - 17
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 47
+    marker_id: KR6l0010_T_047-juan-start
+    span:
+    - body
+    - 0
+    - 7513
+  label: '阿毘達磨大毘婆沙論卷第四十
+
+    七'
+  type: juan
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6l0010_T_048-juan-start
+    span:
+    - body
+    - 0
+    - 7138
+  label: '阿毘達磨大毘婆沙論卷第四十
+
+    八'
+  type: juan
+  level: 1
+- ref:
+    seq: 49
+    marker_id: KR6l0010_T_049-juan-start
+    span:
+    - body
+    - 0
+    - 6782
+  label: '阿毘達磨大毘婆沙論卷第四十
+
+    九'
+  type: juan
+  level: 1
+- ref:
+    seq: 50
+    marker_id: KR6l0010_T_050-juan-start
+    span:
+    - body
+    - 0
+    - 6852
+  label: 阿毘達磨大毘婆沙論卷第五十
+  type: juan
+  level: 1
+- ref:
+    seq: 51
+    marker_id: KR6l0010_T_051-juan-start
+    span:
+    - body
+    - 0
+    - 6940
+  label: '阿毘達磨大毘婆沙論卷第五十
+
+    一'
+  type: juan
+  level: 1
+- ref:
+    seq: 52
+    marker_id: KR6l0010_T_052-juan-start
+    span:
+    - body
+    - 0
+    - 6740
+  label: '阿毘達磨大毘婆沙論卷第五十
+
+    二'
+  type: juan
+  level: 1
+- ref:
+    seq: 53
+    marker_id: KR6l0010_T_053-juan-start
+    span:
+    - body
+    - 0
+    - 6766
+  label: '阿毘達磨大毘婆沙論卷第五十
+
+    三'
+  type: juan
+  level: 1
+- ref:
+    seq: 54
+    marker_id: KR6l0010_T_054-juan-start
+    span:
+    - body
+    - 0
+    - 7088
+  label: '阿毘達磨大毘婆沙論卷第五十
+
+    四'
+  type: juan
+  level: 1
+- ref:
+    seq: 55
+    marker_id: KR6l0010_T_055-juan-start
+    span:
+    - body
+    - 0
+    - 6742
+  label: '阿毘達磨大毘婆沙論卷第五十
+
+    五'
+  type: juan
+  level: 1
+- ref:
+    seq: 56
+    marker_id: KR6l0010_T_056-juan-start
+    span:
+    - body
+    - 0
+    - 7212
+  label: '阿毘達磨大毘婆沙論卷第五十
+
+    六'
+  type: juan
+  level: 1
+- ref:
+    seq: 56
+    marker_id: KR6l0010_T_056-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 2 一行納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 56
+    marker_id: KR6l0010_T_056-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 57
+    marker_id: KR6l0010_T_057-juan-start
+    span:
+    - body
+    - 0
+    - 7077
+  label: '阿毘達磨大毘婆沙論卷第五十
+
+    七'
+  type: juan
+  level: 1
+- ref:
+    seq: 58
+    marker_id: KR6l0010_T_058-juan-start
+    span:
+    - body
+    - 0
+    - 6560
+  label: '阿毘達磨大毘婆沙論卷第五十
+
+    八'
+  type: juan
+  level: 1
+- ref:
+    seq: 59
+    marker_id: KR6l0010_T_059-juan-start
+    span:
+    - body
+    - 0
+    - 7099
+  label: '阿毘達磨大毘婆沙論卷第五十
+
+    九'
+  type: juan
+  level: 1
+- ref:
+    seq: 60
+    marker_id: KR6l0010_T_060-juan-start
+    span:
+    - body
+    - 0
+    - 7000
+  label: 阿毘達磨大毘婆沙論卷第六十
+  type: juan
+  level: 1
+- ref:
+    seq: 61
+    marker_id: KR6l0010_T_061-juan-start
+    span:
+    - body
+    - 0
+    - 7389
+  label: '阿毘達磨大毘婆沙論卷第六十
+
+    一'
+  type: juan
+  level: 1
+- ref:
+    seq: 62
+    marker_id: KR6l0010_T_062-juan-start
+    span:
+    - body
+    - 0
+    - 7423
+  label: '阿毘達磨大毘婆沙論卷第六十
+
+    二'
+  type: juan
+  level: 1
+- ref:
+    seq: 63
+    marker_id: KR6l0010_T_063-juan-start
+    span:
+    - body
+    - 0
+    - 7299
+  label: '阿毘達磨大毘婆沙論卷第六十
+
+    三'
+  type: juan
+  level: 1
+- ref:
+    seq: 63
+    marker_id: KR6l0010_T_063-mulu-1
+    span:
+    - body
+    - 4083
+    - 4083
+  label: 3 有情納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 63
+    marker_id: KR6l0010_T_063-mulu-2
+    span:
+    - body
+    - 4083
+    - 4083
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 64
+    marker_id: KR6l0010_T_064-juan-start
+    span:
+    - body
+    - 0
+    - 7720
+  label: '阿毘達磨大毘婆沙論卷第六十
+
+    四'
+  type: juan
+  level: 1
+- ref:
+    seq: 65
+    marker_id: KR6l0010_T_065-juan-start
+    span:
+    - body
+    - 0
+    - 7402
+  label: '阿毘達磨大毘婆沙論卷第六十
+
+    五'
+  type: juan
+  level: 1
+- ref:
+    seq: 66
+    marker_id: KR6l0010_T_066-juan-start
+    span:
+    - body
+    - 0
+    - 6997
+  label: '阿毘達磨大毘婆沙論卷第六十
+
+    六'
+  type: juan
+  level: 1
+- ref:
+    seq: 67
+    marker_id: KR6l0010_T_067-juan-start
+    span:
+    - body
+    - 0
+    - 6771
+  label: '阿毘達磨大毘婆沙論卷第六十
+
+    七'
+  type: juan
+  level: 1
+- ref:
+    seq: 68
+    marker_id: KR6l0010_T_068-juan-start
+    span:
+    - body
+    - 0
+    - 7177
+  label: '阿毘達磨大毘婆沙論卷第六十
+
+    八'
+  type: juan
+  level: 1
+- ref:
+    seq: 69
+    marker_id: KR6l0010_T_069-juan-start
+    span:
+    - body
+    - 0
+    - 7121
+  label: '阿毘達磨大毘婆沙論卷第六十
+
+    九'
+  type: juan
+  level: 1
+- ref:
+    seq: 70
+    marker_id: KR6l0010_T_070-juan-start
+    span:
+    - body
+    - 0
+    - 7012
+  label: 阿毘達磨大毘婆沙論卷第七十
+  type: juan
+  level: 1
+- ref:
+    seq: 71
+    marker_id: KR6l0010_T_071-juan-start
+    span:
+    - body
+    - 0
+    - 6822
+  label: '阿毘達磨大毘婆沙論卷第七十
+
+    一'
+  type: juan
+  level: 1
+- ref:
+    seq: 71
+    marker_id: KR6l0010_T_071-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 4 十門納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 71
+    marker_id: KR6l0010_T_071-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 72
+    marker_id: KR6l0010_T_072-juan-start
+    span:
+    - body
+    - 0
+    - 6609
+  label: '阿毘達磨大毘婆沙論卷第七十
+
+    二'
+  type: juan
+  level: 1
+- ref:
+    seq: 73
+    marker_id: KR6l0010_T_073-juan-start
+    span:
+    - body
+    - 0
+    - 7186
+  label: '阿毘達磨大毘婆沙論卷第七十
+
+    三'
+  type: juan
+  level: 1
+- ref:
+    seq: 74
+    marker_id: KR6l0010_T_074-juan-start
+    span:
+    - body
+    - 0
+    - 6595
+  label: '阿毘達磨大毘婆沙論卷第七十
+
+    四'
+  type: juan
+  level: 1
+- ref:
+    seq: 75
+    marker_id: KR6l0010_T_075-juan-start
+    span:
+    - body
+    - 0
+    - 6658
+  label: '阿毘達磨大毘婆沙論卷第七十
+
+    五'
+  type: juan
+  level: 1
+- ref:
+    seq: 76
+    marker_id: KR6l0010_T_076-juan-start
+    span:
+    - body
+    - 0
+    - 6822
+  label: '阿毘達磨大毘婆沙論卷第七十
+
+    六'
+  type: juan
+  level: 1
+- ref:
+    seq: 77
+    marker_id: KR6l0010_T_077-juan-start
+    span:
+    - body
+    - 0
+    - 6982
+  label: '阿毘達磨大毘婆沙論卷第七十
+
+    七'
+  type: juan
+  level: 1
+- ref:
+    seq: 78
+    marker_id: KR6l0010_T_078-juan-start
+    span:
+    - body
+    - 0
+    - 6960
+  label: '阿毘達磨大毘婆沙論卷第七十
+
+    八'
+  type: juan
+  level: 1
+- ref:
+    seq: 79
+    marker_id: KR6l0010_T_079-juan-start
+    span:
+    - body
+    - 0
+    - 6897
+  label: '阿毘達磨大毘婆沙論卷第七十
+
+    九'
+  type: juan
+  level: 1
+- ref:
+    seq: 80
+    marker_id: KR6l0010_T_080-juan-start
+    span:
+    - body
+    - 0
+    - 7050
+  label: 阿毘達磨大毘婆沙論卷第八十
+  type: juan
+  level: 1
+- ref:
+    seq: 81
+    marker_id: KR6l0010_T_081-juan-start
+    span:
+    - body
+    - 0
+    - 7170
+  label: '阿毘達磨大毘婆沙論卷第八十
+
+    一'
+  type: juan
+  level: 1
+- ref:
+    seq: 82
+    marker_id: KR6l0010_T_082-juan-start
+    span:
+    - body
+    - 0
+    - 7057
+  label: '阿毘達磨大毘婆沙論卷第八十
+
+    二'
+  type: juan
+  level: 1
+- ref:
+    seq: 83
+    marker_id: KR6l0010_T_083-juan-start
+    span:
+    - body
+    - 0
+    - 7216
+  label: '阿毘達磨大毘婆沙論卷第八十
+
+    三'
+  type: juan
+  level: 1
+- ref:
+    seq: 84
+    marker_id: KR6l0010_T_084-juan-start
+    span:
+    - body
+    - 0
+    - 7228
+  label: '阿毘達磨大毘婆沙論卷第八十
+
+    四'
+  type: juan
+  level: 1
+- ref:
+    seq: 85
+    marker_id: KR6l0010_T_085-juan-start
+    span:
+    - body
+    - 0
+    - 6594
+  label: '阿毘達磨大毘婆沙論卷第八十
+
+    五'
+  type: juan
+  level: 1
+- ref:
+    seq: 86
+    marker_id: KR6l0010_T_086-juan-start
+    span:
+    - body
+    - 0
+    - 7416
+  label: '阿毘達磨大毘婆沙論卷第八十
+
+    六'
+  type: juan
+  level: 1
+- ref:
+    seq: 87
+    marker_id: KR6l0010_T_087-juan-start
+    span:
+    - body
+    - 0
+    - 6628
+  label: '阿毘達磨大毘婆沙論卷第八十
+
+    七'
+  type: juan
+  level: 1
+- ref:
+    seq: 88
+    marker_id: KR6l0010_T_088-juan-start
+    span:
+    - body
+    - 0
+    - 6882
+  label: '阿毘達磨大毘婆沙論卷第八十
+
+    八'
+  type: juan
+  level: 1
+- ref:
+    seq: 89
+    marker_id: KR6l0010_T_089-juan-start
+    span:
+    - body
+    - 0
+    - 7645
+  label: '阿毘達磨大毘婆沙論卷第八十
+
+    九'
+  type: juan
+  level: 1
+- ref:
+    seq: 90
+    marker_id: KR6l0010_T_090-juan-start
+    span:
+    - body
+    - 0
+    - 7135
+  label: 阿毘達磨大毘婆沙論卷第九十
+  type: juan
+  level: 1
+- ref:
+    seq: 91
+    marker_id: KR6l0010_T_091-juan-start
+    span:
+    - body
+    - 0
+    - 7699
+  label: '阿毘達磨大毘婆沙論卷第九十
+
+    一'
+  type: juan
+  level: 1
+- ref:
+    seq: 92
+    marker_id: KR6l0010_T_092-juan-start
+    span:
+    - body
+    - 0
+    - 7599
+  label: '阿毘達磨大毘婆沙論卷第九十
+
+    二'
+  type: juan
+  level: 1
+- ref:
+    seq: 93
+    marker_id: KR6l0010_T_093-juan-start
+    span:
+    - body
+    - 0
+    - 7120
+  label: '阿毘達磨大毘婆沙論卷第九十
+
+    三'
+  type: juan
+  level: 1
+- ref:
+    seq: 93
+    marker_id: KR6l0010_T_093-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 3 智蘊
+  type: mulu
+  level: 1
+- ref:
+    seq: 93
+    marker_id: KR6l0010_T_093-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: 1 學支納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 93
+    marker_id: KR6l0010_T_093-mulu-3
+    span:
+    - body
+    - 17
+    - 17
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 94
+    marker_id: KR6l0010_T_094-juan-start
+    span:
+    - body
+    - 0
+    - 7094
+  label: '阿毘達磨大毘婆沙論卷第九十
+
+    四'
+  type: juan
+  level: 1
+- ref:
+    seq: 95
+    marker_id: KR6l0010_T_095-juan-start
+    span:
+    - body
+    - 0
+    - 6929
+  label: '阿毘達磨大毘婆沙論卷第九十
+
+    五'
+  type: juan
+  level: 1
+- ref:
+    seq: 96
+    marker_id: KR6l0010_T_096-juan-start
+    span:
+    - body
+    - 0
+    - 7198
+  label: '阿毘達磨大毘婆沙論卷第九十
+
+    六'
+  type: juan
+  level: 1
+- ref:
+    seq: 97
+    marker_id: KR6l0010_T_097-juan-start
+    span:
+    - body
+    - 0
+    - 7272
+  label: '阿毘達磨大毘婆沙論卷第九十
+
+    七'
+  type: juan
+  level: 1
+- ref:
+    seq: 97
+    marker_id: KR6l0010_T_097-mulu-1
+    span:
+    - body
+    - 5800
+    - 5800
+  label: 2 五種納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 97
+    marker_id: KR6l0010_T_097-mulu-2
+    span:
+    - body
+    - 5800
+    - 5800
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 98
+    marker_id: KR6l0010_T_098-juan-start
+    span:
+    - body
+    - 0
+    - 6912
+  label: '阿毘達磨大毘婆沙論卷第九十
+
+    八'
+  type: juan
+  level: 1
+- ref:
+    seq: 99
+    marker_id: KR6l0010_T_099-juan-start
+    span:
+    - body
+    - 0
+    - 7208
+  label: '阿毘達磨大毘婆沙論卷第九十
+
+    九'
+  type: juan
+  level: 1
+- ref:
+    seq: 99
+    marker_id: KR6l0010_T_099-mulu-1
+    span:
+    - body
+    - 2819
+    - 2819
+  label: 3 他心智納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 99
+    marker_id: KR6l0010_T_099-mulu-2
+    span:
+    - body
+    - 2819
+    - 2819
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 100
+    marker_id: KR6l0010_T_100-juan-start
+    span:
+    - body
+    - 0
+    - 7131
+  label: 阿毘達磨大毘婆沙論卷第一百
+  type: juan
+  level: 1
+- ref:
+    seq: 101
+    marker_id: KR6l0010_T_101-juan-start
+    span:
+    - body
+    - 0
+    - 6963
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    一'
+  type: juan
+  level: 1
+- ref:
+    seq: 102
+    marker_id: KR6l0010_T_102-juan-start
+    span:
+    - body
+    - 0
+    - 6995
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    二'
+  type: juan
+  level: 1
+- ref:
+    seq: 103
+    marker_id: KR6l0010_T_103-juan-start
+    span:
+    - body
+    - 0
+    - 7364
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    三'
+  type: juan
+  level: 1
+- ref:
+    seq: 104
+    marker_id: KR6l0010_T_104-juan-start
+    span:
+    - body
+    - 0
+    - 7138
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    四'
+  type: juan
+  level: 1
+- ref:
+    seq: 105
+    marker_id: KR6l0010_T_105-juan-start
+    span:
+    - body
+    - 0
+    - 6820
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    五'
+  type: juan
+  level: 1
+- ref:
+    seq: 105
+    marker_id: KR6l0010_T_105-mulu-1
+    span:
+    - body
+    - 6258
+    - 6258
+  label: 4 修智納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 105
+    marker_id: KR6l0010_T_105-mulu-2
+    span:
+    - body
+    - 6258
+    - 6258
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 106
+    marker_id: KR6l0010_T_106-juan-start
+    span:
+    - body
+    - 0
+    - 6996
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    六'
+  type: juan
+  level: 1
+- ref:
+    seq: 107
+    marker_id: KR6l0010_T_107-juan-start
+    span:
+    - body
+    - 0
+    - 7017
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    七'
+  type: juan
+  level: 1
+- ref:
+    seq: 108
+    marker_id: KR6l0010_T_108-juan-start
+    span:
+    - body
+    - 0
+    - 7045
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    八'
+  type: juan
+  level: 1
+- ref:
+    seq: 109
+    marker_id: KR6l0010_T_109-juan-start
+    span:
+    - body
+    - 0
+    - 7442
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    九'
+  type: juan
+  level: 1
+- ref:
+    seq: 109
+    marker_id: KR6l0010_T_109-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 5 七聖納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 109
+    marker_id: KR6l0010_T_109-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 110
+    marker_id: KR6l0010_T_110-juan-start
+    span:
+    - body
+    - 0
+    - 7655
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    一十'
+  type: juan
+  level: 1
+- ref:
+    seq: 111
+    marker_id: KR6l0010_T_111-juan-start
+    span:
+    - body
+    - 0
+    - 7122
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    一十一'
+  type: juan
+  level: 1
+- ref:
+    seq: 112
+    marker_id: KR6l0010_T_112-juan-start
+    span:
+    - body
+    - 0
+    - 6928
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    一十二'
+  type: juan
+  level: 1
+- ref:
+    seq: 112
+    marker_id: KR6l0010_T_112-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 4 業蘊
+  type: mulu
+  level: 1
+- ref:
+    seq: 112
+    marker_id: KR6l0010_T_112-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: 1 惡行納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 112
+    marker_id: KR6l0010_T_112-mulu-3
+    span:
+    - body
+    - 17
+    - 17
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 113
+    marker_id: KR6l0010_T_113-juan-start
+    span:
+    - body
+    - 0
+    - 8869
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    一十三'
+  type: juan
+  level: 1
+- ref:
+    seq: 114
+    marker_id: KR6l0010_T_114-juan-start
+    span:
+    - body
+    - 0
+    - 8669
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    一十四'
+  type: juan
+  level: 1
+- ref:
+    seq: 115
+    marker_id: KR6l0010_T_115-juan-start
+    span:
+    - body
+    - 0
+    - 7407
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    一十五'
+  type: juan
+  level: 1
+- ref:
+    seq: 116
+    marker_id: KR6l0010_T_116-juan-start
+    span:
+    - body
+    - 0
+    - 7213
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    一十六'
+  type: juan
+  level: 1
+- ref:
+    seq: 116
+    marker_id: KR6l0010_T_116-mulu-1
+    span:
+    - body
+    - 3924
+    - 3924
+  label: 2 邪語納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 116
+    marker_id: KR6l0010_T_116-mulu-2
+    span:
+    - body
+    - 3924
+    - 3924
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 117
+    marker_id: KR6l0010_T_117-juan-start
+    span:
+    - body
+    - 0
+    - 7231
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    一十七'
+  type: juan
+  level: 1
+- ref:
+    seq: 118
+    marker_id: KR6l0010_T_118-juan-start
+    span:
+    - body
+    - 0
+    - 7285
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    一十八'
+  type: juan
+  level: 1
+- ref:
+    seq: 118
+    marker_id: KR6l0010_T_118-mulu-1
+    span:
+    - body
+    - 5713
+    - 5713
+  label: 3 害生納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 118
+    marker_id: KR6l0010_T_118-mulu-2
+    span:
+    - body
+    - 5713
+    - 5713
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 119
+    marker_id: KR6l0010_T_119-juan-start
+    span:
+    - body
+    - 0
+    - 7281
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    一十九'
+  type: juan
+  level: 1
+- ref:
+    seq: 120
+    marker_id: KR6l0010_T_120-juan-start
+    span:
+    - body
+    - 0
+    - 7476
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    二十'
+  type: juan
+  level: 1
+- ref:
+    seq: 121
+    marker_id: KR6l0010_T_121-juan-start
+    span:
+    - body
+    - 0
+    - 7364
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    二十一'
+  type: juan
+  level: 1
+- ref:
+    seq: 122
+    marker_id: KR6l0010_T_122-juan-start
+    span:
+    - body
+    - 0
+    - 8107
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    二十二'
+  type: juan
+  level: 1
+- ref:
+    seq: 122
+    marker_id: KR6l0010_T_122-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 4 表無表納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 122
+    marker_id: KR6l0010_T_122-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 123
+    marker_id: KR6l0010_T_123-juan-start
+    span:
+    - body
+    - 0
+    - 7151
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    二十三'
+  type: juan
+  level: 1
+- ref:
+    seq: 124
+    marker_id: KR6l0010_T_124-juan-start
+    span:
+    - body
+    - 0
+    - 6476
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    二十四'
+  type: juan
+  level: 1
+- ref:
+    seq: 124
+    marker_id: KR6l0010_T_124-mulu-1
+    span:
+    - body
+    - 4439
+    - 4439
+  label: 5 自業納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 124
+    marker_id: KR6l0010_T_124-mulu-2
+    span:
+    - body
+    - 4439
+    - 4439
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 125
+    marker_id: KR6l0010_T_125-juan-start
+    span:
+    - body
+    - 0
+    - 7001
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    二十五'
+  type: juan
+  level: 1
+- ref:
+    seq: 126
+    marker_id: KR6l0010_T_126-juan-start
+    span:
+    - body
+    - 0
+    - 7544
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    二十六'
+  type: juan
+  level: 1
+- ref:
+    seq: 127
+    marker_id: KR6l0010_T_127-juan-start
+    span:
+    - body
+    - 0
+    - 5720
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    二十七'
+  type: juan
+  level: 1
+- ref:
+    seq: 127
+    marker_id: KR6l0010_T_127-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 5 大種蘊
+  type: mulu
+  level: 1
+- ref:
+    seq: 127
+    marker_id: KR6l0010_T_127-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: 1 大造納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 127
+    marker_id: KR6l0010_T_127-mulu-3
+    span:
+    - body
+    - 17
+    - 17
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 128
+    marker_id: KR6l0010_T_128-juan-start
+    span:
+    - body
+    - 0
+    - 6015
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    二十八'
+  type: juan
+  level: 1
+- ref:
+    seq: 129
+    marker_id: KR6l0010_T_129-juan-start
+    span:
+    - body
+    - 0
+    - 6048
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    二十九'
+  type: juan
+  level: 1
+- ref:
+    seq: 130
+    marker_id: KR6l0010_T_130-juan-start
+    span:
+    - body
+    - 0
+    - 5540
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    三十'
+  type: juan
+  level: 1
+- ref:
+    seq: 131
+    marker_id: KR6l0010_T_131-juan-start
+    span:
+    - body
+    - 0
+    - 6210
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    三十一'
+  type: juan
+  level: 1
+- ref:
+    seq: 131
+    marker_id: KR6l0010_T_131-mulu-1
+    span:
+    - body
+    - 2002
+    - 2002
+  label: 2 緣納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 131
+    marker_id: KR6l0010_T_131-mulu-2
+    span:
+    - body
+    - 2002
+    - 2002
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 132
+    marker_id: KR6l0010_T_132-juan-start
+    span:
+    - body
+    - 0
+    - 5773
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    三十二'
+  type: juan
+  level: 1
+- ref:
+    seq: 133
+    marker_id: KR6l0010_T_133-juan-start
+    span:
+    - body
+    - 0
+    - 5779
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    三十三'
+  type: juan
+  level: 1
+- ref:
+    seq: 134
+    marker_id: KR6l0010_T_134-juan-start
+    span:
+    - body
+    - 0
+    - 5643
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    三十四'
+  type: juan
+  level: 1
+- ref:
+    seq: 134
+    marker_id: KR6l0010_T_134-mulu-1
+    span:
+    - body
+    - 1538
+    - 1538
+  label: 3 具見納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 134
+    marker_id: KR6l0010_T_134-mulu-2
+    span:
+    - body
+    - 1538
+    - 1538
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 135
+    marker_id: KR6l0010_T_135-juan-start
+    span:
+    - body
+    - 0
+    - 6124
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    三十五'
+  type: juan
+  level: 1
+- ref:
+    seq: 136
+    marker_id: KR6l0010_T_136-juan-start
+    span:
+    - body
+    - 0
+    - 6116
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    三十六'
+  type: juan
+  level: 1
+- ref:
+    seq: 137
+    marker_id: KR6l0010_T_137-juan-start
+    span:
+    - body
+    - 0
+    - 6352
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    三十七'
+  type: juan
+  level: 1
+- ref:
+    seq: 137
+    marker_id: KR6l0010_T_137-mulu-1
+    span:
+    - body
+    - 4839
+    - 4839
+  label: 4 執受納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 137
+    marker_id: KR6l0010_T_137-mulu-2
+    span:
+    - body
+    - 4839
+    - 4839
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 138
+    marker_id: KR6l0010_T_138-juan-start
+    span:
+    - body
+    - 0
+    - 5625
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    三十八'
+  type: juan
+  level: 1
+- ref:
+    seq: 139
+    marker_id: KR6l0010_T_139-juan-start
+    span:
+    - body
+    - 0
+    - 6766
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    三十九'
+  type: juan
+  level: 1
+- ref:
+    seq: 140
+    marker_id: KR6l0010_T_140-juan-start
+    span:
+    - body
+    - 0
+    - 5912
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    四十'
+  type: juan
+  level: 1
+- ref:
+    seq: 141
+    marker_id: KR6l0010_T_141-juan-start
+    span:
+    - body
+    - 0
+    - 6293
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    四十一'
+  type: juan
+  level: 1
+- ref:
+    seq: 142
+    marker_id: KR6l0010_T_142-juan-start
+    span:
+    - body
+    - 0
+    - 6179
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    四十二'
+  type: juan
+  level: 1
+- ref:
+    seq: 142
+    marker_id: KR6l0010_T_142-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 6 根蘊
+  type: mulu
+  level: 1
+- ref:
+    seq: 142
+    marker_id: KR6l0010_T_142-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: 1 根納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 142
+    marker_id: KR6l0010_T_142-mulu-3
+    span:
+    - body
+    - 17
+    - 17
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 143
+    marker_id: KR6l0010_T_143-juan-start
+    span:
+    - body
+    - 0
+    - 6146
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    四十三'
+  type: juan
+  level: 1
+- ref:
+    seq: 144
+    marker_id: KR6l0010_T_144-juan-start
+    span:
+    - body
+    - 0
+    - 6677
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    四十四'
+  type: juan
+  level: 1
+- ref:
+    seq: 145
+    marker_id: KR6l0010_T_145-juan-start
+    span:
+    - body
+    - 0
+    - 5535
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    四十五'
+  type: juan
+  level: 1
+- ref:
+    seq: 146
+    marker_id: KR6l0010_T_146-juan-start
+    span:
+    - body
+    - 0
+    - 6119
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    四十六'
+  type: juan
+  level: 1
+- ref:
+    seq: 147
+    marker_id: KR6l0010_T_147-juan-start
+    span:
+    - body
+    - 0
+    - 5697
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    四十七'
+  type: juan
+  level: 1
+- ref:
+    seq: 147
+    marker_id: KR6l0010_T_147-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 2 有納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 147
+    marker_id: KR6l0010_T_147-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 148
+    marker_id: KR6l0010_T_148-juan-start
+    span:
+    - body
+    - 0
+    - 5988
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    四十八'
+  type: juan
+  level: 1
+- ref:
+    seq: 149
+    marker_id: KR6l0010_T_149-juan-start
+    span:
+    - body
+    - 0
+    - 5667
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    四十九'
+  type: juan
+  level: 1
+- ref:
+    seq: 149
+    marker_id: KR6l0010_T_149-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 3 觸納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 149
+    marker_id: KR6l0010_T_149-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 150
+    marker_id: KR6l0010_T_150-juan-start
+    span:
+    - body
+    - 0
+    - 5898
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    五十'
+  type: juan
+  level: 1
+- ref:
+    seq: 151
+    marker_id: KR6l0010_T_151-juan-start
+    span:
+    - body
+    - 0
+    - 5683
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    五十一'
+  type: juan
+  level: 1
+- ref:
+    seq: 151
+    marker_id: KR6l0010_T_151-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 4 等心納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 151
+    marker_id: KR6l0010_T_151-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 152
+    marker_id: KR6l0010_T_152-juan-start
+    span:
+    - body
+    - 0
+    - 6125
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    五十二'
+  type: juan
+  level: 1
+- ref:
+    seq: 153
+    marker_id: KR6l0010_T_153-juan-start
+    span:
+    - body
+    - 0
+    - 6062
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    五十三'
+  type: juan
+  level: 1
+- ref:
+    seq: 154
+    marker_id: KR6l0010_T_154-juan-start
+    span:
+    - body
+    - 0
+    - 6189
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    五十四'
+  type: juan
+  level: 1
+- ref:
+    seq: 155
+    marker_id: KR6l0010_T_155-juan-start
+    span:
+    - body
+    - 0
+    - 6227
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    五十五'
+  type: juan
+  level: 1
+- ref:
+    seq: 155
+    marker_id: KR6l0010_T_155-mulu-1
+    span:
+    - body
+    - 903
+    - 903
+  label: 5 一心納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 155
+    marker_id: KR6l0010_T_155-mulu-2
+    span:
+    - body
+    - 903
+    - 903
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 156
+    marker_id: KR6l0010_T_156-juan-start
+    span:
+    - body
+    - 0
+    - 6721
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    五十六'
+  type: juan
+  level: 1
+- ref:
+    seq: 156
+    marker_id: KR6l0010_T_156-mulu-1
+    span:
+    - body
+    - 1717
+    - 1717
+  label: 6 魚納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 156
+    marker_id: KR6l0010_T_156-mulu-2
+    span:
+    - body
+    - 6390
+    - 6390
+  label: 7 因緣納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 157
+    marker_id: KR6l0010_T_157-juan-start
+    span:
+    - body
+    - 0
+    - 6344
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    五十七'
+  type: juan
+  level: 1
+- ref:
+    seq: 157
+    marker_id: KR6l0010_T_157-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 7 定蘊
+  type: mulu
+  level: 1
+- ref:
+    seq: 157
+    marker_id: KR6l0010_T_157-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: 1 得納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 157
+    marker_id: KR6l0010_T_157-mulu-3
+    span:
+    - body
+    - 17
+    - 17
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 158
+    marker_id: KR6l0010_T_158-juan-start
+    span:
+    - body
+    - 0
+    - 6586
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    五十八'
+  type: juan
+  level: 1
+- ref:
+    seq: 159
+    marker_id: KR6l0010_T_159-juan-start
+    span:
+    - body
+    - 0
+    - 6353
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    五十九'
+  type: juan
+  level: 1
+- ref:
+    seq: 160
+    marker_id: KR6l0010_T_160-juan-start
+    span:
+    - body
+    - 0
+    - 6371
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    六十'
+  type: juan
+  level: 1
+- ref:
+    seq: 161
+    marker_id: KR6l0010_T_161-juan-start
+    span:
+    - body
+    - 0
+    - 5676
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    六十一'
+  type: juan
+  level: 1
+- ref:
+    seq: 162
+    marker_id: KR6l0010_T_162-juan-start
+    span:
+    - body
+    - 0
+    - 6431
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    六十二'
+  type: juan
+  level: 1
+- ref:
+    seq: 162
+    marker_id: KR6l0010_T_162-mulu-1
+    span:
+    - body
+    - 3312
+    - 3312
+  label: 2 緣納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 162
+    marker_id: KR6l0010_T_162-mulu-2
+    span:
+    - body
+    - 3312
+    - 3312
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 163
+    marker_id: KR6l0010_T_163-juan-start
+    span:
+    - body
+    - 0
+    - 5532
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    六十三'
+  type: juan
+  level: 1
+- ref:
+    seq: 164
+    marker_id: KR6l0010_T_164-juan-start
+    span:
+    - body
+    - 0
+    - 6269
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    六十四'
+  type: juan
+  level: 1
+- ref:
+    seq: 165
+    marker_id: KR6l0010_T_165-juan-start
+    span:
+    - body
+    - 0
+    - 6177
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    六十五'
+  type: juan
+  level: 1
+- ref:
+    seq: 166
+    marker_id: KR6l0010_T_166-juan-start
+    span:
+    - body
+    - 0
+    - 6269
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    六十六'
+  type: juan
+  level: 1
+- ref:
+    seq: 166
+    marker_id: KR6l0010_T_166-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 3 攝納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 166
+    marker_id: KR6l0010_T_166-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 167
+    marker_id: KR6l0010_T_167-juan-start
+    span:
+    - body
+    - 0
+    - 5987
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    六十七'
+  type: juan
+  level: 1
+- ref:
+    seq: 168
+    marker_id: KR6l0010_T_168-juan-start
+    span:
+    - body
+    - 0
+    - 6529
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    六十八'
+  type: juan
+  level: 1
+- ref:
+    seq: 169
+    marker_id: KR6l0010_T_169-juan-start
+    span:
+    - body
+    - 0
+    - 6115
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    六十九'
+  type: juan
+  level: 1
+- ref:
+    seq: 170
+    marker_id: KR6l0010_T_170-juan-start
+    span:
+    - body
+    - 0
+    - 6368
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    七十'
+  type: juan
+  level: 1
+- ref:
+    seq: 171
+    marker_id: KR6l0010_T_171-juan-start
+    span:
+    - body
+    - 0
+    - 6363
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    七十一'
+  type: juan
+  level: 1
+- ref:
+    seq: 172
+    marker_id: KR6l0010_T_172-juan-start
+    span:
+    - body
+    - 0
+    - 6720
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    七十二'
+  type: juan
+  level: 1
+- ref:
+    seq: 173
+    marker_id: KR6l0010_T_173-juan-start
+    span:
+    - body
+    - 0
+    - 5757
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    七十三'
+  type: juan
+  level: 1
+- ref:
+    seq: 174
+    marker_id: KR6l0010_T_174-juan-start
+    span:
+    - body
+    - 0
+    - 5656
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    七十四'
+  type: juan
+  level: 1
+- ref:
+    seq: 174
+    marker_id: KR6l0010_T_174-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 4 不還納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 174
+    marker_id: KR6l0010_T_174-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 175
+    marker_id: KR6l0010_T_175-juan-start
+    span:
+    - body
+    - 0
+    - 6004
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    七十五'
+  type: juan
+  level: 1
+- ref:
+    seq: 176
+    marker_id: KR6l0010_T_176-juan-start
+    span:
+    - body
+    - 0
+    - 6090
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    七十六'
+  type: juan
+  level: 1
+- ref:
+    seq: 177
+    marker_id: KR6l0010_T_177-juan-start
+    span:
+    - body
+    - 0
+    - 6458
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    七十七'
+  type: juan
+  level: 1
+- ref:
+    seq: 178
+    marker_id: KR6l0010_T_178-juan-start
+    span:
+    - body
+    - 0
+    - 6157
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    七十八'
+  type: juan
+  level: 1
+- ref:
+    seq: 179
+    marker_id: KR6l0010_T_179-juan-start
+    span:
+    - body
+    - 0
+    - 6822
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    七十九'
+  type: juan
+  level: 1
+- ref:
+    seq: 180
+    marker_id: KR6l0010_T_180-juan-start
+    span:
+    - body
+    - 0
+    - 6724
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    八十'
+  type: juan
+  level: 1
+- ref:
+    seq: 181
+    marker_id: KR6l0010_T_181-juan-start
+    span:
+    - body
+    - 0
+    - 6410
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    八十一'
+  type: juan
+  level: 1
+- ref:
+    seq: 182
+    marker_id: KR6l0010_T_182-juan-start
+    span:
+    - body
+    - 0
+    - 5915
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    八十二'
+  type: juan
+  level: 1
+- ref:
+    seq: 183
+    marker_id: KR6l0010_T_183-juan-start
+    span:
+    - body
+    - 0
+    - 7123
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    八十三'
+  type: juan
+  level: 1
+- ref:
+    seq: 183
+    marker_id: KR6l0010_T_183-mulu-1
+    span:
+    - body
+    - 5332
+    - 5332
+  label: 5 一行納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 183
+    marker_id: KR6l0010_T_183-mulu-2
+    span:
+    - body
+    - 5332
+    - 5332
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 184
+    marker_id: KR6l0010_T_184-juan-start
+    span:
+    - body
+    - 0
+    - 6779
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    八十四'
+  type: juan
+  level: 1
+- ref:
+    seq: 185
+    marker_id: KR6l0010_T_185-juan-start
+    span:
+    - body
+    - 0
+    - 6057
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    八十五'
+  type: juan
+  level: 1
+- ref:
+    seq: 186
+    marker_id: KR6l0010_T_186-juan-start
+    span:
+    - body
+    - 0
+    - 9037
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    八十六'
+  type: juan
+  level: 1
+- ref:
+    seq: 187
+    marker_id: KR6l0010_T_187-juan-start
+    span:
+    - body
+    - 0
+    - 5773
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    八十七'
+  type: juan
+  level: 1
+- ref:
+    seq: 187
+    marker_id: KR6l0010_T_187-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 8 見蘊
+  type: mulu
+  level: 1
+- ref:
+    seq: 187
+    marker_id: KR6l0010_T_187-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: 1 念住納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 187
+    marker_id: KR6l0010_T_187-mulu-3
+    span:
+    - body
+    - 17
+    - 17
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 188
+    marker_id: KR6l0010_T_188-juan-start
+    span:
+    - body
+    - 0
+    - 5561
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    八十八'
+  type: juan
+  level: 1
+- ref:
+    seq: 189
+    marker_id: KR6l0010_T_189-juan-start
+    span:
+    - body
+    - 0
+    - 5980
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    八十九'
+  type: juan
+  level: 1
+- ref:
+    seq: 190
+    marker_id: KR6l0010_T_190-juan-start
+    span:
+    - body
+    - 0
+    - 5678
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    九十'
+  type: juan
+  level: 1
+- ref:
+    seq: 191
+    marker_id: KR6l0010_T_191-juan-start
+    span:
+    - body
+    - 0
+    - 6597
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    九十一'
+  type: juan
+  level: 1
+- ref:
+    seq: 192
+    marker_id: KR6l0010_T_192-juan-start
+    span:
+    - body
+    - 0
+    - 7268
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    九十二'
+  type: juan
+  level: 1
+- ref:
+    seq: 192
+    marker_id: KR6l0010_T_192-mulu-1
+    span:
+    - body
+    - 2537
+    - 2537
+  label: 2 三有納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 192
+    marker_id: KR6l0010_T_192-mulu-2
+    span:
+    - body
+    - 2537
+    - 2537
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 193
+    marker_id: KR6l0010_T_193-juan-start
+    span:
+    - body
+    - 0
+    - 6853
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    九十三'
+  type: juan
+  level: 1
+- ref:
+    seq: 194
+    marker_id: KR6l0010_T_194-juan-start
+    span:
+    - body
+    - 0
+    - 6340
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    九十四'
+  type: juan
+  level: 1
+- ref:
+    seq: 195
+    marker_id: KR6l0010_T_195-juan-start
+    span:
+    - body
+    - 0
+    - 7228
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    九十五'
+  type: juan
+  level: 1
+- ref:
+    seq: 195
+    marker_id: KR6l0010_T_195-mulu-1
+    span:
+    - body
+    - 1617
+    - 1617
+  label: 3 想納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 195
+    marker_id: KR6l0010_T_195-mulu-2
+    span:
+    - body
+    - 1617
+    - 1617
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 196
+    marker_id: KR6l0010_T_196-juan-start
+    span:
+    - body
+    - 0
+    - 6125
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    九十六'
+  type: juan
+  level: 1
+- ref:
+    seq: 196
+    marker_id: KR6l0010_T_196-mulu-1
+    span:
+    - body
+    - 2360
+    - 2360
+  label: 4 智納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 196
+    marker_id: KR6l0010_T_196-mulu-2
+    span:
+    - body
+    - 2360
+    - 2360
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 197
+    marker_id: KR6l0010_T_197-juan-start
+    span:
+    - body
+    - 0
+    - 6312
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    九十七'
+  type: juan
+  level: 1
+- ref:
+    seq: 198
+    marker_id: KR6l0010_T_198-juan-start
+    span:
+    - body
+    - 0
+    - 7687
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    九十八'
+  type: juan
+  level: 1
+- ref:
+    seq: 198
+    marker_id: KR6l0010_T_198-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 5 見納息
+  type: mulu
+  level: 1
+- ref:
+    seq: 198
+    marker_id: KR6l0010_T_198-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 199
+    marker_id: KR6l0010_T_199-juan-start
+    span:
+    - body
+    - 0
+    - 7465
+  label: '阿毘達磨大毘婆沙論卷第一百
+
+    九十九'
+  type: juan
+  level: 1
+- ref:
+    seq: 200
+    marker_id: KR6l0010_T_200-juan-start
+    span:
+    - body
+    - 0
+    - 7283
+  label: 阿毘達磨大毘婆沙論卷第二百
+  type: juan
+  level: 1
+hash: sha256:d842f3ace7ba7e48c736765937e6e34266f284716ee6a5fb92b8053dacf1bc00
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
