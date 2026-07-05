@@ -521,9 +521,7 @@ markers:
   - {type: punctuation, offset: 2826, content: 。, id: KR6l0010_T_086-bkkpn327}
   - {type: punctuation, offset: 2833, content: 。, id: KR6l0010_T_086-bkkpn328}
   - {type: line-break, offset: 2834, content: '', id: KR6l0010_T_086-0444b26, ed: T, 'n': 0444b26}
-  - {type: substitution, offset: 2835, original: 慼, replacement: 戚, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1069}}
   - {type: punctuation, offset: 2839, content: 。, id: KR6l0010_T_086-bkkpn329}
-  - {type: substitution, offset: 2840, original: 慼, replacement: 戚, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1069}}
   - {type: punctuation, offset: 2847, content: 。, id: KR6l0010_T_086-bkkpn330}
   - {type: line-break, offset: 2851, content: '', id: KR6l0010_T_086-0444b27, ed: T, 'n': 0444b27}
   - {type: punctuation, offset: 2864, content: 。, id: KR6l0010_T_086-bkkpn331}
@@ -601,7 +599,6 @@ markers:
   - {type: line-break, offset: 3262, content: '', id: KR6l0010_T_086-0444c23, ed: T, 'n': 0444c23}
   - {type: punctuation, offset: 3263, content: 。, id: KR6l0010_T_086-bkkpn376}
   - {type: punctuation, offset: 3276, content: 。, id: KR6l0010_T_086-bkkpn377}
-  - {type: substitution, offset: 3276, original: 脇, replacement: 脅, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0562}}
   - {type: line-break, offset: 3278, content: '', id: KR6l0010_T_086-0444c24, ed: T, 'n': 0444c24}
   - {type: punctuation, offset: 3280, content: 。, id: KR6l0010_T_086-bkkpn378}
   - {type: punctuation, offset: 3292, content: 。, id: KR6l0010_T_086-bkkpn379}
@@ -1354,4 +1351,4 @@ markers:
   - {type: line-break, offset: 7416, content: '', id: KR6l0010_T_086-0447c15, ed: T, 'n': 0447c15}
   - {type: line-break, offset: 7416, content: '', id: KR6l0010_T_086-0447c16, ed: T, 'n': 0447c16}
   back: []
-hash: sha256:c50abb40c5dcaa9c65e1c793464dbb7db0da95679e7ed65f893e877be4db167b
+hash: sha256:31edb4b0732a7b095701910bb5946e118716fa058c513000e3618e964f5fff86

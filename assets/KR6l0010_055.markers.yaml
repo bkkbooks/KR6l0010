@@ -181,7 +181,6 @@ markers:
   - {type: punctuation, offset: 919, content: 。, id: KR6l0010_T_055-bkkpn101}
   - {type: punctuation, offset: 927, content: 。, id: KR6l0010_T_055-bkkpn102}
   - {type: variant, offset: 927, length: 4, content: 眾世所言, 宋: 此中應說, 元: 此中應說, 明: 此中應說, 宮: 此中應說}
-  - {type: substitution, offset: 927, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: line-break, offset: 929, content: '', id: KR6l0010_T_055-0283c19, ed: T, 'n': 0283c19}
   - {type: punctuation, offset: 931, content: 。, id: KR6l0010_T_055-bkkpn103}
   - {type: variant, offset: 931, length: 4, content: 此中應說, 宋: 眾世所言, 元: 眾世所言, 明: 眾世所言, 宮: 眾世所言}
@@ -1147,4 +1146,4 @@ markers:
   - {type: line-break, offset: 6742, content: '', id: KR6l0010_T_055-0288a01, ed: T, 'n': 0288a01}
   - {type: line-break, offset: 6742, content: '', id: KR6l0010_T_055-0288a02, ed: T, 'n': 0288a02}
   back: []
-hash: sha256:a05e49f0f7f62bb9def6e9a0ccd025ccc0d3f54a183ab19d2b9209769c92cce0
+hash: sha256:2ec86c0199ef5404ffd0c843350ce791e5ef7a49904bacba7b60719ac4fb62ab
